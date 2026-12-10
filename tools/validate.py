@@ -14,7 +14,7 @@ if __name__ == "__main__":
     seen = set()
     with path.open(encoding="utf-8", newline="") as stream:
         for number, (source, target, context) in enumerate(csv.reader(stream), 1):
-            key = source + (":" + context if context else "")
+            key = source.replace("\\n", "\n") + (":" + context if context else "")
             if not source or not target.strip() or key in seen or not compatible(source, target) or "▁" in target:
                 raise SystemExit(f"Invalid translation at row {number}")
             seen.add(key)

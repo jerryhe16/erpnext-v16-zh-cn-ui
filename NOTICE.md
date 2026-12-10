@@ -5,7 +5,7 @@
 - Frappe 官方 Crowdin 词库来自 [frappe/frappe](https://github.com/frappe/frappe/tree/develop/frappe/locale)。使用 zh 和 zh_TW 的精确原文及上下文匹配。繁体词条转为简体，并调整用户、字段、模块等常用术语。Frappe 原项目按 MIT 授权。
 - ERPNext 官方词库来自 [frappe/erpnext](https://github.com/frappe/erpnext/tree/develop/erpnext/locale)，处理方式同上。ERPNext 原项目按 GPL-3.0 授权。
 - 社区旧译来自 [SolutionAlliance/erpnext_chinese](https://github.com/SolutionAlliance/erpnext_chinese/tree/c948d1e31d453e3f3cb607277e3b24bc55105948)，原项目标注 MIT。
-- 新增校译以 ERPNext、Frappe 的公开界面文本为原文。本次发布仅包含可溯源的上游匹配和按上下文校译的条目。
+- 新增校译以 ERPNext、Frappe 的公开界面文本为原文。新版补充了按单据上下文校订的条目，以及使用本机 Qwen3-4B-Instruct-2507 辅助翻译和复校的公共界面文本。逐条来源见《词条来源.csv》。
 
 本批所用官方 PO 文件的 SHA-256 如下。
 
