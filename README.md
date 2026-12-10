@@ -1,5 +1,23 @@
 # ERPNext v16 简体中文界面补译与桌面图标
 
+## v0.1.1 可安装汉化应用
+
+本版提供 1,515 条简体中文翻译。已在 Frappe 16.63.1、ERPNext 16.62.0 测试站走通物料建档、工单、工序卡和成品入库，并在浏览器复核 25 处字段及页签修订。
+
+[下载 v0.1.1](https://github.com/jerryhe16/erpnext-v16-zh-cn-ui/releases/tag/v0.1.1) · [安装、回退和维护说明](APP.md) · [词条来源](词条来源.csv)
+
+在 Bench 目录执行，将 TEST_SITE 换成测试站名：
+
+```sh
+bench get-app --branch v0.1.1 erpnext_zh_hans https://github.com/jerryhe16/erpnext-v16-zh-cn-ui.git
+bench --site TEST_SITE install-app erpnext_zh_hans
+bench --site TEST_SITE clear-cache
+```
+
+汉化应用适用 [GPL-3.0](LICENSE-app)，上游署名见 [NOTICE.md](NOTICE.md)。原桌面图标与站点配置工具沿用 [MIT](LICENSE)。
+
+## 原有站点补译与图标工具
+
 在 Frappe 与 ERPNext 自带的简体中文基础上，补充物料和桌面导航的高频词条。另附 13 枚桌面图标，覆盖采购、库存、生产、销售、会计等工作区。实测环境为 Frappe **16.53.0**、ERPNext **16.52.1**。
 
 ![桌面图标按职能配色](preview.png)

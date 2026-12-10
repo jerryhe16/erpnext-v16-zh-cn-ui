@@ -1,0 +1,1518 @@
+英文原文,上下文,模块,译文来源
+<code>Agent</code> memories are shared with everyone who uses the agent. <code>User</code> memories are visible only to their user.,,Flow 助手,按上下文校译
+"<code>Imported</code> tools are loaded from a Python module by path. <code>Script</code> tools store code in the database and run it in a <code>safe_exec</code> sandbox. <code>Server</code> tools are extension tools the flow server loaded, mirrored here by the app.",,Flow 助手,按上下文校译
+<code>main</code> must not accept <code>*args</code> or <code>**kwargs</code>.,,Flow 助手,按上下文校译
+"<span class=""h4""><b>Manage</b></span>",,Flow 助手,按上下文校译
+A chat can be shared only with someone who uses Flow.,,Flow 助手,按上下文校译
+A chat can only be shared to view.,,Flow 助手,按上下文校译
+A run belongs to its chat. Delete the chat to remove it.,,Flow 助手,按上下文校译
+A screen or an error is required.,,Flow 助手,按上下文校译
+A user-invocable skill needs a letter or digit in its title.,,Flow 助手,按上下文校译
+Agent Conflict,,Flow 助手,按上下文校译
+Agent Locked,,Flow 助手,按上下文校译
+Agent Mismatch,,Flow 助手,按上下文校译
+Agents this one can hand a task to. Binding one attaches the subagent tool.,,Flow 助手,按上下文校译
+An agent can bind at most {0} skills.,,Flow 助手,按上下文校译
+An agent cannot be its own sub-agent.,,Flow 助手,按上下文校译
+Answers must be a JSON object.,,Flow 助手,按上下文校译
+"Any Flow Model whose Model ID starts with this provider uses these credentials unless it sets its own. For anything else, like Ollama, LM Studio or a gateway, pick OpenAI-compatible endpoint or LiteLLM proxy and set its Base URL.",,Flow 助手,按上下文校译
+Approval Mode,,Flow 助手,按上下文校译
+Approval Seq,,Flow 助手,按上下文校译
+Attachment Indexing Failed,,Flow 助手,按上下文校译
+Attachment Search Failed,,Flow 助手,按上下文校译
+Auto Sync,,Flow 助手,按上下文校译
+Auto-approve,,Flow 助手,按上下文校译
+Available to All Agents,,Flow 助手,按上下文校译
+Blocked URL,,Flow 助手,按上下文校译
+Cache Read,,Flow 助手,按上下文校译
+Cache Write,,Flow 助手,按上下文校译
+Cannot Delete,,Flow 助手,按上下文校译
+Cannot Read PDF,,Flow 助手,按上下文校译
+Chunk Count,,Flow 助手,按上下文校译
+Chunk Index,,Flow 助手,按上下文校译
+Chunk Overlap,,Flow 助手,按上下文校译
+Chunk Size,,Flow 助手,按上下文校译
+Chunk Size must be at least 1.,,Flow 助手,按上下文校译
+Chunking,,Flow 助手,按上下文校译
+Code has invalid Python syntax: {0},,Flow 助手,按上下文校译
+Code is required for Script tools.,,Flow 助手,按上下文校译
+Connection OK,,Flow 助手,按上下文校译
+Content Fields,,Flow 助手,按上下文校译
+Context Window,,Flow 助手,按上下文校译
+Conversation this run belongs to.,,Flow 助手,按上下文校译
+Could not import tool from {0}: {1},,Flow 助手,按上下文校译
+Could not resolve URL host.,,Flow 助手,按上下文校译
+Cron Expression,,Flow 助手,按上下文校译
+Definition,,Flow 助手,按上下文校译
+Denied,,Flow 助手,按上下文校译
+Description (LLM-facing),,Flow 助手,按上下文校译
+Description Too Long,,Flow 助手,按上下文校译
+Detail,,Flow 助手,按上下文校译
+Disabled Agent,,Flow 助手,按上下文校译
+Disabled Model,,Flow 助手,按上下文校译
+Document that fired the trigger.,,Flow 助手,按上下文校译
+Duplicate Skill Command,,Flow 助手,按上下文校译
+Embedding Dimension,,Flow 助手,按上下文校译
+Hybrid,,Flow 助手,frappe-zh
+Input,,Flow 助手,frappe-zh
+Invalid Condition,,Flow 助手,frappe-zh_TW
+Invalid JSON,,Flow 助手,frappe-zh_TW
+Invalid Token,,Flow 助手,legacy
+Last Synced At,,Flow 助手,frappe-zh
+Message is required.,,Flow 助手,frappe-zh_TW
+Missing Dependency,,Flow 助手,frappe-zh
+Mode,,Flow 助手,frappe-zh_TW
+Model ID,,Flow 助手,frappe-zh_TW
+Questions,,Flow 助手,frappe-zh
+records,,Flow 助手,frappe-zh
+Restricted,,Flow 助手,frappe-zh
+Server,,Flow 助手,legacy
+Server Scripts Disabled,,Flow 助手,legacy
+Session,,Flow 助手,frappe-zh_TW
+System Generated,,Flow 助手,frappe-zh
+Title is required.,,Flow 助手,frappe-zh
+Unsaved Changes,,Flow 助手,frappe-zh
+(A) Balance Qty,,库存与物料,按上下文校译
+(B) Expected Balance Qty,,库存与物料,按上下文校译
+(C) Change in Stock Value,,库存与物料,按上下文校译
+(D) Expected Change in Stock Value,,库存与物料,按上下文校译
+(E) Valuation Rate,,库存与物料,按上下文校译
+(F) Expected Valuation Rate,,库存与物料,按上下文校译
+(G) Balance Stock Value,,库存与物料,按上下文校译
+(H) Expected Balance Stock Value,,库存与物料,按上下文校译
+1 batch that shares one value,,库存与物料,按上下文校译
+1 entry,,库存与物料,按上下文校译
+1 notice,,库存与物料,按上下文校译
+1 serial number,,库存与物料,按上下文校译
+A parcel size you ship often.,,库存与物料,按上下文校译
+A place where you keep stock.,,库存与物料,按上下文校译
+Adds up to,,库存与物料,按上下文校译
+Adjusted By,,库存与物料,按上下文校译
+Adjustment Date,,库存与物料,按上下文校译
+Adjustment Entry,,库存与物料,按上下文校译
+Adjustment Time,,库存与物料,按上下文校译
+All batches together,,库存与物料,按上下文校译
+All Differences,,库存与物料,按上下文校译
+All Entries,,库存与物料,按上下文校译
+All serial numbers together,,库存与物料,按上下文校译
+All units share one average rate.,,库存与物料,按上下文校译
+Average per unit,,库存与物料,按上下文校译
+Backdated,,库存与物料,按上下文校译
+Backdated Entries Will Be Blocked,,库存与物料,按上下文校译
+Backdated Entry Not Allowed,,库存与物料,按上下文校译
+Batch value,,库存与物料,按上下文校译
+Batch {0} has no stock left in {1}.,,库存与物料,按上下文校译
+batches,,库存与物料,按上下文校译
+Batches share one value,,库存与物料,按上下文校译
+Brands,,库存与物料,按上下文校译
+Cancel Stock Ledger Entries,,库存与物料,按上下文校译
+"Cannot post Standard Cost item {0} on {1}: it is before {2}, the effective date of its latest Standard Valuation Rate {3}.",,库存与物料,erpnext-zh
+Choose an item and a warehouse,,库存与物料,按上下文校译
+Company must be text,,库存与物料,按上下文校译
+Could not load older entries,,库存与物料,按上下文校译
+Could not load the breakdown,,库存与物料,按上下文校译
+Created by Scheduler,,库存与物料,按上下文校译
+Delivered {0},,库存与物料,按上下文校译
+Delivery Note {0} is cancelled,,库存与物料,按上下文校译
+Do you want to continue?,,库存与物料,按上下文校译
+Effective Date,,库存与物料,按上下文校译
+Effective Date cannot be a future date.,,库存与物料,erpnext-zh
+Effective Date cannot be before the last stock transaction date {0}.,,库存与物料,erpnext-zh
+Effective Date must be after {0} (the last Standard Cost {1}).,,库存与物料,erpnext-zh
+Excess Return,,库存与物料,按上下文校译
+Expected Value Based On,,库存与物料,按上下文校译
+Finished Good Quantity,,库存与物料,按上下文校译
+Finished Good Quantity Exceeded,,库存与物料,按上下文校译
+First Difference per Item-Warehouse,,库存与物料,按上下文校译
+For Standard Cost items: the Manufacture/Repack consumed cost vs standard rate difference is booked here. Falls back to the Company's Default Manufacturing Variance Account.,,库存与物料,erpnext-zh
+For Standard Cost items: the purchase price vs standard rate difference is booked here. Falls back to the Company's Default Purchase Price Variance Account.,,库存与物料,erpnext-zh
+Item Standard Cost,,库存与物料,erpnext-zh
+Item Standard Cost cannot be cancelled because stock transactions exist for Item {0} on or after the Effective Date {1}. Cancel those transactions first.,,库存与物料,erpnext-zh
+Item {0} must be a stock Item,,库存与物料,legacy
+Item {0} not found,,库存与物料,legacy
+Manufacturing Variance Account,,库存与物料,erpnext-zh
+Manufacturing Variance for {0},,库存与物料,erpnext-zh
+Minimum quantity should be as per Stock UOM,,库存与物料,legacy
+No Standard Valuation Rate found for Item {0} in Company {1} as on {2}. Please create an Item Standard Cost record.,,库存与物料,erpnext-zh
+"On submission, stock transactions for Item {0} cannot be posted with a date before {1} — backdated entries will be blocked.",,库存与物料,erpnext-zh
+"Once this Standard Cost is submitted, stock transactions for Item {0} in {1} cannot be posted with a date before the Effective Date {2}. Post any backdated entries before submitting.",,库存与物料,erpnext-zh
+Outdated,,库存与物料,erpnext-zh_TW
+Please set a Manufacturing Variance Account for Item {0} or a Default Manufacturing Variance Account in Company {1}.,,库存与物料,erpnext-zh
+Please set a Purchase Price Variance Account for Item {0} or a Default Purchase Price Variance Account in Company {1}.,,库存与物料,erpnext-zh
+Purchase Price Variance Account,,库存与物料,erpnext-zh
+Purchase Price Variance for {0},,库存与物料,erpnext-zh
+Requested Quantity,,库存与物料,legacy
+Revaluation,,库存与物料,erpnext-zh
+Revaluation Entry,,库存与物料,erpnext-zh
+Row #{0}: Enter a Valuation Rate for Item {1} to set up its opening Standard Cost.,,库存与物料,erpnext-zh
+"Row #{0}: Valuation Rate for Item {1} must be the same across all rows, as it is the item's company-wide Standard Cost.",,库存与物料,erpnext-zh
+Standard Cost,,库存与物料,erpnext-zh
+Standard Cost can only be set up for {0} in {1} before any stock transaction exists.,,库存与物料,erpnext-zh
+Standard Valuation Rate,,库存与物料,erpnext-zh
+Standard Valuation Rate must be greater than zero.,,库存与物料,erpnext-zh
+"Stock Reconciliation that revalues on-hand stock to this standard rate: auto-created when the rate is changed here, or the reconciliation that captured this rate (opening entry or rate change).",,库存与物料,erpnext-zh
+Stock Value Difference,,库存与物料,legacy
+Valid Upto,,库存与物料,legacy
+Valuation Method cannot be changed to or from 'Standard Cost' for {0} because stock transactions already exist for it.,,库存与物料,erpnext-zh
+"Valuation Method for Item {0} must be Moving Average because Serial No Wise Valuation is disabled. Enable Serial No Wise Valuation to use FIFO, LIFO or Standard Cost.",,库存与物料,erpnext-zh
+Valuation Method of Item {0} must be set to 'Standard Cost'.,,库存与物料,erpnext-zh
+{0} is not a stock item.,,库存与物料,erpnext-zh
+1 raw material,,生产与 BOM,按上下文校译
+3D Model,,生产与 BOM,按上下文校译
+A design with the status {0} cannot be changed. Make a new revision to change it.,,生产与 BOM,按上下文校译
+"A kind of workstation, with its costs.",,生产与 BOM,按上下文校译
+A machine or place where operations are done.,,生产与 BOM,按上下文校译
+A newer revision of this design already exists.,,生产与 BOM,按上下文校译
+A phantom BOM cannot use 'Produce Item per Operation'.,,生产与 BOM,按上下文校译
+A row in {0} was removed because its design part is not in the new design file.,,生产与 BOM,按上下文校译
+"A step in making an item, like cutting or assembly.",,生产与 BOM,按上下文校译
+A view of your workstations and what each is doing.,,生产与 BOM,按上下文校译
+A {0} cannot be made from a {1} Blanket Order,,生产与 BOM,按上下文校译
+Add raw materials to the finished good.,,生产与 BOM,按上下文校译
+All parts are mapped to items,,生产与 BOM,按上下文校译
+Allows operations in a BOM. Work Orders make Job Cards for these operations.,,生产与 BOM,按上下文校译
+Already Paused,,生产与 BOM,按上下文校译
+Already Started,,生产与 BOM,按上下文校译
+An agreement to buy or sell an item at a fixed price over a period.,,生产与 BOM,按上下文校译
+an operator,,生产与 BOM,按上下文校译
+An order to make a quantity of an item.,,生产与 BOM,按上下文校译
+Assemblies {0} and {1} are mapped to item {2} but have different raw materials.,,生产与 BOM,按上下文校译
+Attach a STEP file (.step or .stp) or a CSV file.,,生产与 BOM,按上下文校译
+Batch Size cannot be negative.,,生产与 BOM,按上下文校译
+Blanket Order {0} is a {1} order and cannot be used on a {2},,生产与 BOM,按上下文校译
+"Blanket Order {0} is for {1}, not {2}",,生产与 BOM,按上下文校译
+"Blanket Order {0} is in {1}, not {2}",,生产与 BOM,按上下文校译
+BOM Creator Material,,生产与 BOM,按上下文校译
+BOM Creator Operation,,生产与 BOM,按上下文校译
+BOM Node,,生产与 BOM,按上下文校译
+BOM Operations,,生产与 BOM,按上下文校译
+"BOM {0} is the BOM of an operation in {1}, which track semi-finished goods. Amend those BOMs to use the new BOM so their operation materials are fetched again.",,生产与 BOM,按上下文校译
+BOM {0} uses itself as a raw material.,,生产与 BOM,按上下文校译
+BOMs are already created from this design. Cancel them to create them again.,,生产与 BOM,按上下文校译
+"Build a multi-level BOM by hand or from a CAD design, plan its operations, and create the BOMs.",,生产与 BOM,按上下文校译
+CAD File,,生产与 BOM,按上下文校译
+Cannot activate BOM {0} because sub-assembly BOMs {1} are not active,,生产与 BOM,按上下文校译
+Cannot deactivate or cancel BOM as it is used in the active Subcontracting BOM {0},,生产与 BOM,按上下文校译
+"Cannot disable {0}, as there are BOMs with operations.",,生产与 BOM,按上下文校译
+Cannot plan {0} {1} of Item {2} against Sales Order {3}. Only {4} {1} is left to plan.,,生产与 BOM,按上下文校译
+Cannot use {0} as {1} is disabled in {2},,生产与 BOM,按上下文校译
+Changes from {0},,生产与 BOM,按上下文校译
+Compare with Previous Revision,,生产与 BOM,按上下文校译
+Complete in Job Card,,生产与 BOM,按上下文校译
+Components Returned,,生产与 BOM,按上下文校译
+Continue to Transfer,,生产与 BOM,按上下文校译
+Create BOMs,,生产与 BOM,按上下文校译
+Create Items for Parts Without an Item,,生产与 BOM,按上下文校译
+Create Missing Items,,生产与 BOM,按上下文校译
+Current BOM and New BOM must have the same company and currency,,生产与 BOM,按上下文校译
+Design,,生产与 BOM,按上下文校译
+Design File,,生产与 BOM,按上下文校译
+Design Name,,生产与 BOM,按上下文校译
+Design Quantity,,生产与 BOM,按上下文校译
+Design View,,生产与 BOM,按上下文校译
+Downtime overlaps with {0} for workstation {1},,生产与 BOM,按上下文校译
+Each operation makes an item that a later operation can use. The last operation makes the finished good.,,生产与 BOM,按上下文校译
+"Each operation produces its own output item and puts it in stock, for example Cut Sheet, then Painted Sheet, then the final Box.",,生产与 BOM,按上下文校译
+Enable Operations & Job Cards,,生产与 BOM,按上下文校译
+Exclude from BOM,,生产与 BOM,按上下文校译
+Fix These Before Creating BOMs,,生产与 BOM,按上下文校译
+Fix These Steps,,生产与 BOM,按上下文校译
+For Warehouse {0} must be a non-group warehouse under {1}.,,生产与 BOM,按上下文校译
+"How much of each item to make, and when.",,生产与 BOM,按上下文校译
+"How much you expect to sell, to plan production.",,生产与 BOM,按上下文校译
+Invalid 3D Model,,生产与 BOM,按上下文校译
+Invalid BOM,,生产与 BOM,按上下文校译
+Invalid Design File,,生产与 BOM,按上下文校译
+Invalid Parent Node,,生产与 BOM,按上下文校译
+Inward Order Summary,,生产与 BOM,按上下文校译
+Is Assembly,,生产与 BOM,按上下文校译
+Item Group for New Items,,生产与 BOM,按上下文校译
+Item group of the items created from design parts.,,生产与 BOM,按上下文校译
+Item {0}: {1} qty produced.,,生产与 BOM,按上下文校译
+Items To Be Delivered,,生产与 BOM,按上下文校译
+Job Card {0} has more components returned than transferred. Cancel its return entries first.,,生产与 BOM,按上下文校译
+"Job Card {0} has no completed quantity yet. Click Start Job when the work begins, then click Complete Job and enter the quantity made. After that you can submit it.",,生产与 BOM,按上下文校译
+Job Card {0} is already paused.,,生产与 BOM,按上下文校译
+Job Card {0} is already started for {1}.,,生产与 BOM,按上下文校译
+Job Card {0} is not for workstation {1},,生产与 BOM,按上下文校译
+Job Card {0} is not open,,生产与 BOM,按上下文校译
+Job Card {0} is not paused.,,生产与 BOM,按上下文校译
+"Job Card {0}: Completed Qty and Process Loss of operation {1} add up to {2}, but the previous operation {3} completed only {4}. Reduce {5} to {6}.",,生产与 BOM,按上下文校译
+Job Not Done Yet,,生产与 BOM,按上下文校译
+Last Step,,生产与 BOM,按上下文校译
+Makes,,生产与 BOM,按上下文校译
+Manufactured Qty ({0}) cannot be less than the Disassembled Qty ({1}) of Work Order {2}. Cancel the disassembly first.,,生产与 BOM,按上下文校译
+Map an item to these parts: {0},,生产与 BOM,按上下文校译
+Map Items,,生产与 BOM,按上下文校译
+Map the finished good to an item.,,生产与 BOM,按上下文校译
+Matched On,,生产与 BOM,按上下文校译
+Matching parts to items...,,生产与 BOM,按上下文校译
+Materials row #{0},,生产与 BOM,按上下文校译
+Missing Design Name,,生产与 BOM,按上下文校译
+Move Materials,,生产与 BOM,按上下文校译
+Move the raw materials to the Work In Progress warehouse {0} first. Click Move Materials on Job Card {1} and submit the Stock Entry it opens. Then click Start Job.,,生产与 BOM,按上下文校译
+New BOM {0} must be submitted and active,,生产与 BOM,按上下文校译
+New Revision,,生产与 BOM,按上下文校译
+No open Sales Orders found for this Sales Forecast's items. Use {0} to see the forecasted demand.,,生产与 BOM,按上下文校译
+No raw materials,,生产与 BOM,按上下文校译
+Node,,生产与 BOM,按上下文校译
+Node of the assembly this part goes into. 0 means the finished good.,,生产与 BOM,按上下文校译
+Node of the design part. 0 means the finished good.,,生产与 BOM,按上下文校译
+Not Enough Stock,,生产与 BOM,按上下文校译
+Not Paused,,生产与 BOM,按上下文校译
+Number of periods must be greater than zero,,生产与 BOM,按上下文校译
+Only a submitted Production Plan can be closed or re-opened,,生产与 BOM,按上下文校译
+"Only a submitted Work Order can be closed, stopped or resumed",,生产与 BOM,按上下文校译
+"Only one step can be the Last Step, but it is ticked on steps {0}.",,生产与 BOM,按上下文校译
+Only stock items can be forecast: {0},,生产与 BOM,按上下文校译
+Only {0} {1} of {2} is pending to request in Job Card {3}.,,生产与 BOM,按上下文校译
+Operation Name,,生产与 BOM,按上下文校译
+Operation of the routing that uses this material.,,生产与 BOM,按上下文校译
+Operation Time (Minutes),,生产与 BOM,按上下文校译
+"Operation {0} has already completed or lost {1}, more than the {2} that operation {3} would have. Cancel the Job Cards of operation {0} first.",,生产与 BOM,按上下文校译
+Operations Not Enabled,,生产与 BOM,按上下文校译
+Operations row #{0},,生产与 BOM,按上下文校译
+Output Item,,生产与 BOM,按上下文校译
+Output Item BOM,,生产与 BOM,按上下文校译
+Output Item not set,,生产与 BOM,按上下文校译
+Output Node,,生产与 BOM,按上下文校译
+Output of Operation ID,,生产与 BOM,按上下文校译
+Output Qty,,生产与 BOM,按上下文校译
+Output Quantity,,生产与 BOM,按上下文校译
+Parent Node,,生产与 BOM,按上下文校译
+Parent Warehouse {0} must be a group warehouse of company {1},,生产与 BOM,按上下文校译
+Part,,生产与 BOM,按上下文校译
+Part Name,,生产与 BOM,按上下文校译
+Part Node,,生产与 BOM,按上下文校译
+Part Number,,生产与 BOM,按上下文校译
+Part number of the top assembly in the design file.,,生产与 BOM,按上下文校译
+Part {0} is inside its own assembly.,,生产与 BOM,按上下文校译
+"Part {0} is mapped to item {1}, which is also its own assembly.",,生产与 BOM,按上下文校译
+Part {0} was removed because its assembly is not in the new design file.,,生产与 BOM,按上下文校译
+Parts from the submitted design file cannot be removed: {0},,生产与 BOM,按上下文校译
+Parts Without an Item,,生产与 BOM,按上下文校译
+Parts {0} and {1} in the same assembly are mapped to item {2}.,,生产与 BOM,按上下文校译
+Pending Qty {0} cannot be more than the {1} left after the Total Completed Qty,,生产与 BOM,按上下文校译
+Pick a BOM to copy its raw materials into this step. Leave it empty to add the raw materials yourself with Add Raw Materials.,,生产与 BOM,按上下文校译
+Placements in Model,,生产与 BOM,按上下文校译
+Plans the work orders and materials needed for your demand.,,生产与 BOM,按上下文校译
+Previous Quantity,,生产与 BOM,按上下文校译
+Previous Revision,,生产与 BOM,按上下文校译
+Produce Item per Operation,,生产与 BOM,按上下文校译
+Production Plan {0} is {1},,生产与 BOM,按上下文校译
+Quantity Changed,,生产与 BOM,按上下文校译
+Quantity from the design file.,,生产与 BOM,按上下文校译
+Quantity of the output item this operation makes for the whole Work Order,,生产与 BOM,按上下文校译
+Raw Materials Not Moved,,生产与 BOM,按上下文校译
+Raw Materials To Be Received,,生产与 BOM,按上下文校译
+Record Output,,生产与 BOM,按上下文校译
+"Replace a BOM everywhere it is used, or update the cost of all BOMs.",,生产与 BOM,按上下文校译
+Request Missing Materials,,生产与 BOM,按上下文校译
+Revision,,生产与 BOM,按上下文校译
+Revisions,,生产与 BOM,按上下文校译
+Routing Required,,生产与 BOM,按上下文校译
+Routing {0} is disabled,,生产与 BOM,按上下文校译
+Row #{0}: Account {1} must be an Expense ledger account of company {2},,生产与 BOM,按上下文校译
+"Row #{0}: attach the 3D model as a STEP, STL or GLB file.",,生产与 BOM,按上下文校译
+"Row #{0}: BOM {1} is not an active, submitted BOM of item {2}.",,生产与 BOM,按上下文校译
+Row #{0}: Company {1} already has an expense account,,生产与 BOM,按上下文校译
+Row #{0}: Delivery Date {1} cannot be before From Date {2},,生产与 BOM,按上下文校译
+Row #{0}: Demand Qty is mandatory,,生产与 BOM,按上下文校译
+Row #{0}: Item {1} has Operation {2}. Set a Routing to create BOMs with operations.,,生产与 BOM,按上下文校译
+Row #{0}: Item {1} is not in Blanket Order {2},,生产与 BOM,按上下文校译
+Row #{0}: Parent Node {1} does not exist.,,生产与 BOM,按上下文校译
+Row #{0}: Rate {1} differs from the rate {2} agreed in Blanket Order {3},,生产与 BOM,按上下文校译
+Row #{0}: set the Part Number or the Item.,,生产与 BOM,按上下文校译
+"Row #{0}: Since 'Produce Item per Operation' is enabled, the BOM {1} cannot be used for Sub Assembly Items",,生产与 BOM,按上下文校译
+Row #{0}: the placements in the model are not valid.,,生产与 BOM,按上下文校译
+Row {0}: Employee {1} is already working at this time on another Job Card,,生产与 BOM,按上下文校译
+Row {0}: Employee {1} is already working from {2} to {3} on Job Card {4},,生产与 BOM,按上下文校译
+Row {0}: level {1} does not follow the level of the row above.,,生产与 BOM,按上下文校译
+Sales Forecast {0} already has Master Production Schedule {1},,生产与 BOM,按上下文校译
+Sales Order Qty Exceeded,,生产与 BOM,按上下文校译
+Save and Submit,,生产与 BOM,按上下文校译
+Save the design before creating BOMs.,,生产与 BOM,按上下文校译
+Save the Production Plan before creating Material Requests,,生产与 BOM,按上下文校译
+Select the parts to map and set their items.,,生产与 BOM,按上下文校译
+Set the Design Name or the Finished Good.,,生产与 BOM,按上下文校译
+Set {0} in Item {1} or disable {2} in {3},,生产与 BOM,按上下文校译
+"STEP file (.step or .stp) or CSV file. A CSV file needs a Level or Item Number column, a Part Number or Part Name column, and a Quantity column.",,生产与 BOM,按上下文校译
+Step {0} ({1}),,生产与 BOM,按上下文校译
+"STEP, STL or GLB file of a material added in ERPNext, used to place it in the 3D model.",,生产与 BOM,按上下文校译
+Subcontracted Qty,,生产与 BOM,按上下文校译
+Submit Job Card {0} before making its Manufacture entry,,生产与 BOM,按上下文校译
+Submit this design before creating BOMs.,,生产与 BOM,按上下文校译
+Submit this design before making a new revision.,,生产与 BOM,按上下文校译
+Suggest Items,,生产与 BOM,按上下文校译
+Superseded,,生产与 BOM,按上下文校译
+The BOM of the finished good gets its operations from this routing.,,生产与 BOM,按上下文校译
+The BOM of the finished good is made for this quantity. Part quantities are for one finished good.,,生产与 BOM,按上下文校译
+The BOMs are being created. The status changes when they are ready.,,生产与 BOM,按上下文校译
+The BOMs could not be created. See the Error Log in the Details tab.,,生产与 BOM,按上下文校译
+The BOMs of this design are being created. Wait until the status changes.,,生产与 BOM,按上下文校译
+The CSV file has no parts.,,生产与 BOM,按上下文校译
+The CSV file needs a Level or an Item Number column.,,生产与 BOM,按上下文校译
+The CSV file needs a Part Number or a Part Name column.,,生产与 BOM,按上下文校译
+The CSV file needs a Quantity column.,,生产与 BOM,按上下文校译
+The materials and operations it takes to make an item.,,生产与 BOM,按上下文校译
+The order of operations to make an item.,,生产与 BOM,按上下文校译
+The progress of a BOM replacement or cost update.,,生产与 BOM,按上下文校译
+The STEP file has an assembly that contains itself.,,生产与 BOM,按上下文校译
+The STEP file has more than {0} parts.,,生产与 BOM,按上下文校译
+The STEP file has no product structure.,,生产与 BOM,按上下文校译
+The STEP file is incomplete or damaged.,,生产与 BOM,按上下文校译
+The STEP file refers to a missing {0} #{1}.,,生产与 BOM,按上下文校译
+the target warehouse,,生产与 BOM,按上下文校译
+The work done for one operation of a work order.,,生产与 BOM,按上下文校译
+"These raw materials are short in their source warehouse, so the transfer cannot be submitted yet.",,生产与 BOM,按上下文校译
+This design has a newer revision. Create BOMs from the latest revision.,,生产与 BOM,按上下文校译
+This design has no previous revision.,,生产与 BOM,按上下文校译
+This makes a Stock Entry that puts {0} made in this Job Card into {1}.,,生产与 BOM,按上下文校译
+This revision has the same parts as {0}.,,生产与 BOM,按上下文校译
+Tick Last Step on the step that makes {0}. Its Output Item must be {0}.,,生产与 BOM,按上下文校译
+Tick this on the step that makes this BOM's own item. The other steps make in-between items.,,生产与 BOM,按上下文校译
+"Time a workstation stood idle, and why.",,生产与 BOM,按上下文校译
+To Move,,生产与 BOM,按上下文校译
+To Time must be after From Time,,生产与 BOM,按上下文校译
+"To use operations, enable {0} in {1}.",,生产与 BOM,按上下文校译
+Use the item as a raw material without its own BOM.,,生产与 BOM,按上下文校译
+Warehouse {0} is a group warehouse,,生产与 BOM,按上下文校译
+Work Order status cannot be set to {0},,生产与 BOM,按上下文校译
+Work Order {0} is already Closed,,生产与 BOM,按上下文校译
+Work Orders are made larger to cover their BOM's % Process Loss,,生产与 BOM,按上下文校译
+Work Orders include this loss,,生产与 BOM,按上下文校译
+Workstation Type {0} has no enabled Workstation,,生产与 BOM,按上下文校译
+You cannot read the design file {0}.,,生产与 BOM,按上下文校译
+{0} and {1} are mapped to item {2}. Only one BOM can be made for an item.,,生产与 BOM,按上下文校译
+"{0} has no raw materials. Click Add Raw Materials for this step in the Steps section, or select a BOM for its output item {1}.",,生产与 BOM,按上下文校译
+{0} is mandatory for a {1} Blanket Order,,生产与 BOM,按上下文校译
+{0} items created,,生产与 BOM,按上下文校译
+{0} must be a group warehouse of company {1}.,,生产与 BOM,按上下文校译
+{0} parts mapped,,生产与 BOM,按上下文校译
+{0} raw materials,,生产与 BOM,按上下文校译
+{0} step {1} ({2}),,生产与 BOM,按上下文校译
+{0}: add raw materials or operations.,,生产与 BOM,按上下文校译
+{0}: an operation can use only the output of an earlier operation.,,生产与 BOM,按上下文校译
+{0}: an operation output can be used only when each operation produces an item.,,生产与 BOM,按上下文校译
+{0}: choose an earlier operation of this BOM.,,生产与 BOM,按上下文校译
+"{0}: choose one design part, one item or one earlier operation output.",,生产与 BOM,按上下文校译
+{0}: choose the item this step makes.,,生产与 BOM,按上下文校译
+"{0}: choose the Output Item, that is the item this step makes.",,生产与 BOM,按上下文校译
+{0}: design part node {1} does not exist.,,生产与 BOM,按上下文校译
+{0}: map an item before creating its BOM.,,生产与 BOM,按上下文校译
+{0}: map an item for every raw material.,,生产与 BOM,按上下文校译
+{0}: set the operation time.,,生产与 BOM,按上下文校译
+{0}: set the Workstation Type.,,生产与 BOM,按上下文校译
+{0}: the operation is not part of this BOM.,,生产与 BOM,按上下文校译
+"{0}: this is the Last Step, so its Output Item must be {1}.",,生产与 BOM,按上下文校译
+{0}: {1} moved out of {2},,生产与 BOM,按上下文校译
+Average Commission Rate,,会计,legacy
+Conditions will be applied on all the selected items combined.,,会计,legacy
+Detailed,,会计,erpnext-zh_TW
+Inter Company Purchase Invoice,,会计,legacy
+Invoiced Amount (Excl. Tax),,会计,legacy
+Row #{0}: Asset {1} must be submitted,,会计,legacy
+System will notify to increase or decrease quantity or amount,,会计,legacy
+Purchase Order Required for Purchase Invoice & Receipt Creation,,采购,legacy
+Purchase Receipt Required for Purchase Invoice Creation,,采购,legacy
+"Scorecard variables can be used, as well as:
+{total_score} (the total score from that period),
+{period_number} (the number of periods to present day)",,采购,legacy
+"""{0}"" is not a valid date. Use {1}",,其他,frappe-zh_TW
+"""{0}"" is not a valid datetime. Use {1}",,其他,frappe-zh_TW
+"""{0}"" is not a valid {1}",,其他,frappe-zh
+"""{0}"" is not a valid {1} — {2}",,其他,frappe-zh_TW
+"""{0}"" is not a valid {1}.",,其他,frappe-zh
+"""{0}"" is not valid — {1}",,其他,frappe-zh_TW
+"""{0}"" is not valid. Allowed: {1}",,其他,frappe-zh
+"""{0}"" is not valid. Use duration format: d h m s",,其他,frappe-zh_TW
+"0 means this row references a base item: non-empty fields override it, empty fields mean no opinion. 1 means a full item the layer added, rendered as it stands.",,其他,frappe-zh_TW
+1 node,,其他,frappe-zh_TW
+1 row,,其他,frappe-zh_TW
+"<b>{0}</b> is shipped by its app. Saving this layout keeps your arrangement, and the app's later changes to this page's layout will stop showing up here. Its roles, icon and visibility keep following the app either way, and <b>Reset to Standard</b> undoes this.",,其他,frappe-zh_TW
+"<div class=""section-head import-log-title"">Import Log</div>",,其他,frappe-zh_TW
+A custom settings map already exists for {0}.,,其他,frappe-zh_TW
+A customization for {0} already exists for this layer.,,其他,frappe-zh_TW
+A folder cannot have a File URL,,其他,frappe-zh_TW
+A Frappe UI page has to be Standard. Its Vue source lives in the app's page folder.,,其他,frappe-zh_TW
+A layout with this name already exists,,其他,frappe-zh_TW
+"A sidebar needs at least one entry that leads somewhere. Put one back, or use Reset to drop this arrangement.",,其他,frappe-zh_TW
+A Single (Settings) doctype.,,其他,frappe-zh_TW
+"A site's overrides on a standard (app-shipped) workspace. Site-owned and standard-only: there is no user layer, deliberately -- a private workspace is already yours to edit directly, and a public one is the site's. The merge is split on purpose. Roles, icon, visibility and sequence are a true diff, so an app's later changes to them keep flowing through. Content is a snapshot, so customizing the layout freezes it against app updates: workspace content is nested editor blocks where headings, paragraphs and spacers carry no key at all, and a delta cannot be written against unkeyed prose. Do not ""fix"" this into one or the other; `reset_workspace_customization` is the escape hatch.",,其他,frappe-zh_TW
+A snippet named {0} already exists for {1}.,,其他,frappe-zh_TW
+A standard settings map already exists for {0} in {1}.,,其他,frappe-zh_TW
+A standard sidebar needs a module or an app to be written to.,,其他,frappe-zh_TW
+A standard workspace belongs to the module that ships it.,,其他,frappe-zh_TW
+A standard workspace is shipped by the app; changes are saved as customizations.,,其他,frappe-zh_TW
+A standard workspace stays in the module that ships it.,,其他,frappe-zh_TW
+A user preview on a link (rest the pointer on it),,其他,frappe-zh_TW
+Access added.,,其他,frappe-zh_TW
+Action failed.,,其他,frappe-zh_TW
+Add a section,,其他,frappe-zh_TW
+Add attachment,,其他,frappe-zh_TW
+Add More,,其他,legacy
+Add Page,,其他,frappe-zh_TW
+Add Permission,,其他,frappe-zh_TW
+Add Permission for {0},,其他,frappe-zh_TW
+Add Report,,其他,frappe-zh_TW
+Add role,,其他,frappe-zh_TW
+Add Series,,其他,frappe-zh_TW
+Add Task,,其他,erpnext-zh_TW
+Add To Folder,,其他,frappe-zh_TW
+Add to the Sidebar,,其他,frappe-zh_TW
+Add User,,其他,frappe-zh_TW
+Add User to {0},,其他,frappe-zh_TW
+Add Workspace,,其他,frappe-zh_TW
+Add {0} Access to {1},,其他,frappe-zh_TW
+Add {0} to a module,,其他,frappe-zh_TW
+Added Roles,,其他,frappe-zh_TW
+Added to global search,,其他,frappe-zh_TW
+Added Widgets,,其他,frappe-zh_TW
+added {0} row(s) to {1},,其他,frappe-zh_TW
+Added {0} to {1},,其他,frappe-zh_TW
+AI API Key,,其他,frappe-zh_TW
+AI session does not belong to this page,,其他,frappe-zh_TW
+AI session not found,,其他,frappe-zh_TW
+AI Settings,,其他,frappe-zh_TW
+Alert dismissed,,其他,frappe-zh_TW
+Align center,,其他,frappe-zh_TW
+Align left,,其他,frappe-zh_TW
+Align right,,其他,frappe-zh_TW
+All available columns added.,,其他,frappe-zh_TW
+All Results,,其他,legacy
+Allow Guest Access,,其他,frappe-zh
+"Allow switching between list, kanban, report, and other views from the toolbar",,其他,frappe-zh_TW
+Allowed: {0},,其他,frappe-zh_TW
+Allows the user to amend a cancelled document into a new copy.,,其他,frappe-zh_TW
+Allows the user to cancel submitted documents.,,其他,frappe-zh_TW
+Allows the user to export document data from the system.,,其他,frappe-zh_TW
+Allows the user to print or download the document as a PDF.,,其他,frappe-zh_TW
+Allows the user to search and select records in other forms. This does not allow the user to view the record itself.,,其他,frappe-zh_TW
+Allows the user to send emails linked to the document.,,其他,frappe-zh_TW
+Allows the user to share document access with other users who may not have access to the document themselves.,,其他,frappe-zh_TW
+Allows the user to submit documents.,,其他,frappe-zh_TW
+Allows the user to use import documents into the system.,,其他,frappe-zh_TW
+Allows the user to view the value of a masked field in the document.,,其他,frappe-zh_TW
+An error occurred while updating your session defaults.,,其他,frappe-zh_TW
+And,,其他,frappe-zh
+Another AI request is still processing. Please wait.,,其他,frappe-zh_TW
+"Another {0} in this workspace is already labelled {1}. Labels are used to tell widgets apart when the workspace is saved, so the two would overwrite each other. Please pick a different label.",,其他,frappe-zh_TW
+API key for the selected AI model provider,,其他,frappe-zh_TW
+App that produced this notification; used to scope app-specific panels. Derived from the reference document when not set explicitly.,,其他,frappe-zh_TW
+"App {0} is not installed, so a standard dock cannot be written to it.",,其他,frappe-zh_TW
+"App {0} is not installed, so a standard sidebar cannot be written to it.",,其他,frappe-zh_TW
+App-shipped roles whose access is revoked on this site.,,其他,frappe-zh_TW
+Appearance,,其他,legacy
+Applied,,其他,legacy
+Applies to DocType,,其他,frappe-zh_TW
+Applying…,,其他,frappe-zh_TW
+Apps shows the hook-driven apps screen. Desktop Icons shows the arrangeable desktop icon grid instead.,,其他,frappe-zh_TW
+Archive of the previous navigation. Nothing reads it at runtime; it is kept as the migration's source so the conversion to module sidebars can be run again.,,其他,frappe-zh_TW
+Are you sure you want to leave? Unsaved changes will be lost.,,其他,frappe-zh_TW
+Are you sure you want to resend the invitation?,,其他,frappe-zh_TW
+Ascending,,其他,legacy
+assistant,,其他,frappe-zh_TW
+Async items (loading state),,其他,frappe-zh_TW
+Attachment Gallery,,其他,frappe-zh_TW
+Attachment Gallery filters must target File.,,其他,frappe-zh_TW
+Attempt,,其他,frappe-zh_TW
+Authorization POST requests must use application/x-www-form-urlencoded,,其他,frappe-zh_TW
+Autoname: {0},,其他,frappe-zh_TW
+Available to all users,,其他,frappe-zh_TW
+Back:,,其他,frappe-zh
+Background,,其他,legacy
+Background color,,其他,frappe-zh_TW
+Background Job Activity,,其他,frappe-zh_TW
+Background Task,,其他,frappe-zh_TW
+Barcode or QR code from a field or static value,,其他,frappe-zh_TW
+Based on,,其他,frappe-zh_TW
+"Basic (hover, or focus with Tab)",,其他,frappe-zh_TW
+Basic (icon + title + description),,其他,frappe-zh_TW
+Basic (label + hint),,其他,frappe-zh_TW
+Basic actions,,其他,frappe-zh_TW
+"Blank means the site layer, which applies to everyone and is overridden by each user's own arrangement.",,其他,frappe-zh_TW
+Block,,其他,frappe-zh_TW
+Blockquote,,其他,frappe-zh_TW
+Blocks,,其他,frappe-zh_TW
+Board name is required,,其他,frappe-zh_TW
+Boolean,,其他,frappe-zh_TW
+Border,,其他,frappe-zh_TW
+Borders,,其他,frappe-zh_TW
+Breadcrumb,,其他,frappe-zh_TW
+Bullet list,,其他,frappe-zh_TW
+Camera access needs a secure (HTTPS) connection and a browser with camera support.,,其他,frappe-zh_TW
+Camera permission was denied. Allow camera access in your browser settings and try again.,,其他,frappe-zh_TW
+Can only unlink an Address or a Contact,,其他,frappe-zh_TW
+Cancel the referencing document first,,其他,frappe-zh_TW
+Cancelled {0} linked documents.,,其他,frappe-zh_TW
+Canvas,,其他,frappe-zh_TW
+Category for the in-app notification. Used for filtering and per-user email preferences.,,其他,frappe-zh_TW
+Cell padding,,其他,frappe-zh_TW
+Change Language,,其他,frappe-zh_TW
+Change Time Zone,,其他,frappe-zh_TW
+changed {0},,其他,frappe-zh_TW
+chat,,其他,frappe-zh
+"Check the link, or open one from the dashboard list.",,其他,frappe-zh_TW
+Child table fields need 'name' in `fields` when using distinct or aggregate queries.,,其他,frappe-zh_TW
+Choose a starting point for your print format.,,其他,frappe-zh_TW
+Choose whether forms should be displayed in compact or full width.,,其他,frappe-zh_TW
+Choose which notification types are emailed to you. Unchecked types still show as in-app notifications.,,其他,frappe-zh_TW
+Chromium renderer unavailable,,其他,frappe-zh_TW
+Chromium unavailable: this format uses a Typst block.,,其他,frappe-zh_TW
+Circular parent reference for {0},,其他,frappe-zh_TW
+clarification,,其他,frappe-zh_TW
+Classic Format Data,,其他,frappe-zh_TW
+Clear all,,其他,frappe-zh_TW
+Clear Customizations,,其他,frappe-zh_TW
+Clear the filters to see all records.,,其他,frappe-zh_TW
+cleared {0},,其他,frappe-zh_TW
+Click below to login.,,其他,frappe-zh_TW
+Click below to reset your password.,,其他,frappe-zh_TW
+Click Customize to add your first widget.,,其他,frappe-zh_TW
+Click on the {0} menu to edit,,其他,frappe-zh_TW
+Code block,,其他,frappe-zh_TW
+Column name is required,,其他,frappe-zh_TW
+Compact,,其他,frappe-zh_TW
+Complete registration,,其他,frappe-zh_TW
+Component ID,,其他,frappe-zh_TW
+Condition based field,,其他,frappe-zh_TW
+Configure conditional naming rules for {0}. Rules are applied in priority order.,,其他,frappe-zh_TW
+Configure fields,,其他,frappe-zh_TW
+Configure fields to show when searching for {0} globally. Open global search via {1}.,,其他,frappe-zh_TW
+Configure form view behaviour.,,其他,frappe-zh_TW
+Configure list view behaviour.,,其他,frappe-zh_TW
+Configure naming series options for {0}. You can choose a series when creating a document.,,其他,frappe-zh_TW
+Configure print formats for {0}. You can choose a format when printing or emailing a document.,,其他,frappe-zh_TW
+Configure your email settings.,,其他,frappe-zh_TW
+Content must be a JSON object,,其他,frappe-zh_TW
+Content must be valid JSON,,其他,frappe-zh_TW
+Control who can see this workspace and how it appears.,,其他,frappe-zh_TW
+Converted from the old Print Format Builder,,其他,frappe-zh_TW
+Copy,,其他,frappe-zh_TW
+Copy file URL to clipboard,,其他,frappe-zh_TW
+Could not cancel {0} linked documents: {1},,其他,frappe-zh_TW
+Could not convert this print format,,其他,frappe-zh_TW
+Could not delete {0} linked documents: {1},,其他,frappe-zh_TW
+Could not load the dock. Please try again.,,其他,frappe-zh_TW
+Could not load the sidebar. Please try again.,,其他,frappe-zh_TW
+Could not load this image,,其他,frappe-zh_TW
+Could not load this section. Please refresh the page.,,其他,frappe-zh_TW
+Could not load this tab.,,其他,frappe-zh_TW
+Could not open the dock manager. Please refresh the page.,,其他,frappe-zh_TW
+Could not open the sidebar editor. Please refresh the page.,,其他,frappe-zh_TW
+Could not render the preview,,其他,frappe-zh_TW
+Could not start the camera.,,其他,frappe-zh_TW
+Could not update,,其他,frappe-zh_TW
+Could not write {0} to {1}. Left unchanged.,,其他,frappe-zh_TW
+Could not write {0}'s dock to it. Left unchanged.,,其他,frappe-zh_TW
+Couldn't load options,,其他,frappe-zh_TW
+Couldn't render this letter head for the previewed document,,其他,frappe-zh_TW
+Couldn't render this template for the previewed document,,其他,frappe-zh_TW
+Create a new Customer,,其他,legacy
+Create a notification to alert users about {0} events.,,其他,frappe-zh_TW
+Create a print format to customize how {0} prints.,,其他,frappe-zh_TW
+Create a template to reuse when emailing {0}.,,其他,frappe-zh_TW
+Create a workflow to control the states {0} moves through.,,其他,frappe-zh_TW
+Create a {0} document first to preview this print format.,,其他,frappe-zh_TW
+Create Board,,其他,frappe-zh_TW
+Create Contact,,其他,erpnext-zh_TW
+Create Folder,,其他,frappe-zh_TW
+Create Layout,,其他,frappe-zh_TW
+Create layout,,其他,frappe-zh_TW
+Create New User,,其他,frappe-zh_TW
+Create your first {0} to get started.,,其他,frappe-zh_TW
+Creator's Access,,其他,frappe-zh_TW
+Current value,,其他,frappe-zh_TW
+Current version,,其他,frappe-zh_TW
+Currently hidden,,其他,frappe-zh_TW
+Currently visible,,其他,frappe-zh_TW
+Custom Block,,其他,legacy
+Custom hint text,,其他,frappe-zh_TW
+Custom HTML format,,其他,frappe-zh_TW
+Custom icon,,其他,frappe-zh_TW
+Custom icon + footer,,其他,frappe-zh_TW
+Custom Module Renamed,,其他,frappe-zh_TW
+Custom Sidebar,,其他,frappe-zh_TW
+Custom Workspace,,其他,frappe-zh_TW
+Dashboard List,,其他,frappe-zh_TW
+Data Import Skipped Row,,其他,frappe-zh_TW
+Data Import Value Mapping,,其他,frappe-zh_TW
+Decrease indent,,其他,frappe-zh_TW
+Default Layout,,其他,frappe-zh_TW
+Default Manufacturing Variance Account,,其他,erpnext-zh
+Default Purchase Price Variance Account,,其他,erpnext-zh
+Default updated,,其他,frappe-zh_TW
+Default Work In Progress Warehouse,,其他,legacy
+Delay,,其他,frappe-zh_TW
+Delete All Documents,,其他,frappe-zh_TW
+Delete layout <strong>{0}</strong>?,,其他,frappe-zh_TW
+Delete naming rule {0}?,,其他,frappe-zh_TW
+Delete Page,Title of confirmation dialog,其他,frappe-zh_TW
+Delete series {0}?,,其他,frappe-zh_TW
+Delete snippet,,其他,frappe-zh_TW
+Delete the <b>{0}</b> workspace? This cannot be undone.,,其他,frappe-zh_TW
+Delete the snippet '{0}'?,,其他,frappe-zh_TW
+Deleted {0} linked documents.,,其他,frappe-zh_TW
+Deleted {0} records from {1} doctype,,其他,frappe-zh_TW
+Deleting documents...,,其他,frappe-zh_TW
+Deleting...,,其他,frappe-zh_TW
+Depends on: {0},,其他,frappe-zh_TW
+Deprecated,,其他,frappe-zh_TW
+Descending,,其他,legacy
+Desktop Icons,,其他,frappe-zh_TW
+Desktop Page,,其他,frappe-zh_TW
+Direction,,其他,frappe-zh_TW
+Disable all notification and alert sounds across the application.,,其他,frappe-zh_TW
+Disabled options (a page-size picker),,其他,frappe-zh_TW
+Discard your unapplied changes and go back to what this format prints?,,其他,frappe-zh_TW
+Discarding…,,其他,frappe-zh_TW
+Dismissible,,其他,frappe-zh_TW
+"Display a sidebar in forms with attachments, preview image, tags, and other details.",,其他,frappe-zh_TW
+Display exact timestamps instead of relative time in the activity timeline.,,其他,frappe-zh_TW
+Display the filter and group-by sidebar in list views.,,其他,frappe-zh_TW
+Display the search bar in the navigation area for quick access.,,其他,frappe-zh_TW
+Distribute Additional Costs Based On,,其他,legacy
+Do you want to delete {0} along with all linked documents?,,其他,frappe-zh_TW
+Doc Values,,其他,frappe-zh_TW
+Dock Item,,其他,frappe-zh_TW
+Dock Items,,其他,frappe-zh_TW
+Dock updated,,其他,frappe-zh_TW
+Dock updated for everyone,,其他,frappe-zh_TW
+DocType Settings Map,,其他,frappe-zh_TW
+DocType Settings Map Item,,其他,frappe-zh_TW
+DocType {0} is not available for discovery,,其他,frappe-zh_TW
+DocType {0} not found,,其他,frappe-zh_TW
+DocTypes this role can access.,,其他,frappe-zh_TW
+Document Permissions,,其他,frappe-zh_TW
+Don't panic. Run this command and reload the page:,,其他,frappe-zh_TW
+Download JSON,,其他,legacy
+Download Skipped Rows,,其他,frappe-zh_TW
+Draft Blocks,,其他,frappe-zh_TW
+Draft Data,,其他,frappe-zh_TW
+Draft data must be an object,,其他,frappe-zh_TW
+Draft discarded,,其他,frappe-zh_TW
+"Drag into the layout, or click to insert",,其他,frappe-zh_TW
+Drag to change corner radius,,其他,frappe-zh_TW
+Drag to change {0} {1},,其他,frappe-zh_TW
+Drag to reorder,,其他,frappe-zh_TW
+Drop fields here,,其他,frappe-zh_TW
+Duplicate ID {0} in rows {1},,其他,frappe-zh_TW
+Duplicate Label,,其他,frappe-zh_TW
+"Duplicate {0} labels: {1}. Labels are used to tell widgets apart when a workspace is saved, so each {0} needs a unique label.",,其他,frappe-zh_TW
+e.g. row.qty > 0,,其他,frappe-zh_TW
+e.g. {0},,其他,frappe-zh_TW
+Each row maps a field on a Single (Settings) doctype to surface for this doctype.,,其他,frappe-zh_TW
+Edit in Full Page,,其他,legacy
+Edit layout,,其他,frappe-zh_TW
+Edit Letter Head HTML,,其他,frappe-zh_TW
+Edit Series,,其他,frappe-zh_TW
+Edit Typst,,其他,frappe-zh_TW
+Editor,,其他,frappe-zh_TW
+Either the documents to process or a root document is required,,其他,frappe-zh_TW
+Email account created,,其他,frappe-zh_TW
+Email address,,其他,legacy
+Email Campaign For,,其他,legacy
+Email everyone for <b>{0}</b> notifications? This adds it to every user's email preferences. Users can still opt out individually afterwards.,,其他,frappe-zh_TW
+Email me for these notification types,,其他,frappe-zh_TW
+Empty canvas. Drag and drop fields to build from scratch.,,其他,frappe-zh_TW
+Empty Typst block,,其他,frappe-zh_TW
+Enable checkboxes to select multiple records and perform bulk operations.,,其他,frappe-zh_TW
+Enable developer mode to change whether a dock is standard -- it is backed by a file in its app.,,其他,frappe-zh_TW
+Enable developer mode to change whether a sidebar is standard -- it is backed by a file in its app.,,其他,frappe-zh_TW
+Enable developer mode to create a standard Print Format Snippet,,其他,frappe-zh_TW
+Enable Email Notifications for All Users,,其他,frappe-zh_TW
+Enable the notification type before emailing it to users.,,其他,frappe-zh_TW
+Enable this option to include the field in the data import template,,其他,frappe-zh_TW
+Enabling email for {0} across all users in the background.,,其他,frappe-zh_TW
+Enter this code to complete your login.,,其他,frappe-zh_TW
+Everyone is back on the dock this app ships,,其他,frappe-zh_TW
+Expand/Collapse,,其他,frappe-zh_TW
+Expected an unsaved Print Format document,,其他,frappe-zh_TW
+Export this snippet to its module so it ships with the app. Requires developer mode.,,其他,frappe-zh_TW
+Export to app,,其他,frappe-zh_TW
+Exported to the app,,其他,frappe-zh_TW
+Failed Scheduled Jobs,,其他,frappe-zh_TW
+Failed to add access.,,其他,frappe-zh_TW
+Failed to add user.,,其他,frappe-zh_TW
+Failed to create user.,,其他,frappe-zh_TW
+Failed to load data.,,其他,frappe-zh_TW
+Failed to load Kanban board,,其他,frappe-zh_TW
+Failed to load settings,,其他,frappe-zh_TW
+Failed to remove permission.,,其他,frappe-zh_TW
+Failed to render template: {0},,其他,frappe-zh_TW
+Failed to save,,其他,frappe-zh_TW
+Failed to save permission.,,其他,frappe-zh_TW
+Fallback themes,,其他,frappe-zh_TW
+Fast card,,其他,frappe-zh_TW
+Field \u201c{0}\u201d no longer exists on {1},,其他,frappe-zh_TW
+Field label,,其他,frappe-zh_TW
+Field saved as snippet,,其他,frappe-zh_TW
+Fieldname on the Settings DocType to surface for this doctype.,,其他,frappe-zh_TW
+file,,其他,legacy
+Filters & Sorting,,其他,frappe-zh_TW
+Filters applied,,其他,frappe-zh_TW
+Filters applied to Link queries and Attachment Gallery files.,,其他,frappe-zh_TW
+First Used On,,其他,frappe-zh_TW
+Follows a promise,,其他,frappe-zh_TW
+Font size,,其他,frappe-zh_TW
+For everyone,,其他,frappe-zh_TW
+For Standard Cost items: the Manufacture/Repack consumed cost vs standard rate difference is booked here.,,其他,erpnext-zh
+For {0},,其他,frappe-zh_TW
+Force a new page,,其他,frappe-zh_TW
+Forms,,其他,frappe-zh_TW
+Gantt View Mode,,其他,frappe-zh_TW
+Gap,,其他,frappe-zh_TW
+Generating preview…,,其他,frappe-zh_TW
+Geo,,其他,frappe-zh_TW
+Get notified when there's a new reply in an email thread you're part of.,,其他,frappe-zh_TW
+Global,,其他,frappe-zh_TW
+Global Layouts,,其他,frappe-zh_TW
+Global Search,,其他,legacy
+Global search updated,,其他,frappe-zh_TW
+Going to Projects,,其他,frappe-zh_TW
+Granted,,其他,frappe-zh_TW
+Great,,其他,frappe-zh_TW
+Grid,,其他,frappe-zh_TW
+Groups and submenus,,其他,frappe-zh_TW
+"Groups, shortcuts and disabled rows",,其他,frappe-zh_TW
+Heading {0},,其他,frappe-zh_TW
+Height,,其他,frappe-zh_TW
+"Hi {0}, an account has been created for you at {1}. Before you can log in, you'll need to set your password.",,其他,frappe-zh_TW
+"Hide this item. Explicit rather than implied by the row's presence, which is what lets a user's `hidden: 0` un-hide something the site hid.",,其他,frappe-zh_TW
+Horizontal,,其他,frappe-zh_TW
+"Horizontal (arrows move between tabs, Home/End jump)",,其他,frappe-zh_TW
+Horizontal rule,,其他,frappe-zh_TW
+"Horizontal, with icons",,其他,frappe-zh_TW
+Hover me,,其他,frappe-zh_TW
+How do you want to start?,,其他,frappe-zh_TW
+"How this entry reads on the rail. Required when the row adds and optional when it references, exactly as `icon` is -- and outside the row's identity, so re-labelling can never detach a row from itself.",,其他,frappe-zh_TW
+Icon-only pills (label becomes the accessible name),,其他,frappe-zh_TW
+Icons,,其他,legacy
+If this was you:,,其他,frappe-zh_TW
+If this wasn't you:,,其他,frappe-zh_TW
+"If you didn't request this code, you can safely ignore this email.",,其他,frappe-zh_TW
+"If you didn't request this, you can safely ignore this email. Your account is safe.",,其他,frappe-zh_TW
+"If you didn't request this, you can safely ignore this email. Your password won't be changed.",,其他,frappe-zh_TW
+"If you weren't expecting this account, you can safely ignore this email.",,其他,frappe-zh_TW
+"If you weren't expecting this, you can safely ignore this email.",,其他,frappe-zh_TW
+Image is too large. Please use an image smaller than 5 MB.,,其他,frappe-zh_TW
+Image size,,其他,frappe-zh_TW
+Import Action,,其他,frappe-zh_TW
+Import could not start. Please resolve the errors in the import file.,,其他,frappe-zh_TW
+"Importing or updating {0} of {1}, {2}",,其他,frappe-zh_TW
+Include in Import Template,,其他,frappe-zh_TW
+Include {0} in global search,,其他,frappe-zh_TW
+Increase indent,,其他,frappe-zh_TW
+Inherit,,其他,frappe-zh_TW
+Insert image,,其他,frappe-zh_TW
+Insert link,,其他,frappe-zh_TW
+Insert or Update Records,,其他,frappe-zh_TW
+Insert video,,其他,frappe-zh_TW
+Interactive content (a filters panel),,其他,frappe-zh_TW
+Intervals,,其他,legacy
+Invalid aggregate function: {0},,其他,frappe-zh_TW
+"Invalid Filters for field {0}. Filters must be a list of filters, where each filter is a list with four values: doctype, fieldname, operator, and value.",,其他,frappe-zh_TW
+Invalid Filters for field {0}. Filters must be valid JSON.,,其他,frappe-zh_TW
+Invalid image data: must be a base64-encoded data URL,,其他,frappe-zh_TW
+Invalid image data: must be a base64-encoded image data URL,,其他,frappe-zh_TW
+Invalid Snippet,,其他,frappe-zh_TW
+Invalid Typst block,,其他,frappe-zh_TW
+Invalid Typst markup,,其他,frappe-zh_TW
+Invalid value for {0},,其他,frappe-zh_TW
+Invalid Web Form Request,,其他,frappe-zh_TW
+Invitation resent,,其他,frappe-zh_TW
+IP address:,,其他,frappe-zh_TW
+Is Default Module,,其他,frappe-zh_TW
+Is Running,,其他,frappe-zh_TW
+It expires in 1 minute.,,其他,frappe-zh_TW
+It expires in {0} minutes.,,其他,frappe-zh_TW
+Italic,,其他,frappe-zh_TW
+"Item definitions (shortcuts / charts / cards ...) backing blocks the site added, so they can be rendered. Managed by the workspace editor.",,其他,frappe-zh_TW
+Its assets are missing. Build the app that ships it.,,其他,frappe-zh_TW
+Its assets are missing. Build the app that ships this page.,,其他,frappe-zh_TW
+JSON value must be an object,,其他,frappe-zh_TW
+Just for me,,其他,frappe-zh_TW
+Keep scanner open after scan,,其他,frappe-zh_TW
+Keep together,,其他,frappe-zh_TW
+"Kept in the row so an explicitly hidden entry stays hidden when its app later adds entries, instead of reappearing because it is simply absent.",,其他,frappe-zh_TW
+Key required,,其他,frappe-zh_TW
+Kind,,其他,frappe-zh_TW
+Label Color,,其他,frappe-zh_TW
+Label gap,,其他,frappe-zh_TW
+Label side,,其他,frappe-zh_TW
+"Language, timezone and notification preferences.",,其他,frappe-zh_TW
+Last Interaction On,,其他,frappe-zh_TW
+Last Task Type,,其他,frappe-zh_TW
+Layers,,其他,frappe-zh_TW
+Layout <b>{0}</b> created,,其他,frappe-zh_TW
+Layout <b>{0}</b> deleted,,其他,frappe-zh_TW
+Layout <b>{0}</b> updated,,其他,frappe-zh_TW
+Layout name,,其他,frappe-zh_TW
+Layout name is required,,其他,frappe-zh_TW
+Leave blank to inherit the app-shipped color.,,其他,frappe-zh_TW
+Leave blank to inherit the app-shipped icon.,,其他,frappe-zh_TW
+Leave blank to make this snippet available for all document types,,其他,frappe-zh_TW
+Leave blank to make this template available in all print formats,,其他,frappe-zh_TW
+Leave blank to show every row. Reference the row with,,其他,frappe-zh_TW
+Leave empty to grant {0} directly.,,其他,frappe-zh_TW
+Legacy html content (frappe.show_alert),,其他,frappe-zh_TW
+Letterhead footer with HTML content,,其他,frappe-zh_TW
+Letterhead with custom CSS,,其他,frappe-zh_TW
+Letterhead with HTML content,,其他,frappe-zh_TW
+Limits,,其他,frappe-zh_TW
+Links To,,其他,frappe-zh_TW
+List virtualization failed to load. Rendering full list.,,其他,frappe-zh_TW
+Live (updates via set_value),,其他,frappe-zh_TW
+Load a document to see live status,,其他,frappe-zh_TW
+Load the template from a file in a module instead of the Template field. Requires developer mode.,,其他,frappe-zh_TW
+Loading full tree...,,其他,frappe-zh_TW
+Loading preview...,,其他,frappe-zh_TW
+Loading…,,其他,frappe-zh
+Locale,,其他,frappe-zh_TW
+Long,,其他,legacy
+Long current page (truncates),,其他,frappe-zh_TW
+Long text (wraps),,其他,frappe-zh_TW
+Manage Dock,,其他,frappe-zh_TW
+Manage Layouts,,其他,frappe-zh_TW
+Manage priority,,其他,frappe-zh_TW
+Manage Workspaces,,其他,frappe-zh_TW
+Manage your profile information and display picture.,,其他,frappe-zh_TW
+Map To,,其他,frappe-zh_TW
+Mappings,,其他,legacy
+Mark as Standard,,其他,frappe-zh_TW
+"Marks this DocType as deprecated. It will continue to work, but users will be warned against using it.",,其他,frappe-zh_TW
+Matched,,其他,frappe-zh_TW
+Merge fields,,其他,frappe-zh_TW
+Merged From,,其他,frappe-zh_TW
+Metadata JSON,,其他,frappe-zh_TW
+Method {0} is not available for discovery,,其他,frappe-zh_TW
+Method {0} is not available for discovery on DocType {1},,其他,frappe-zh_TW
+Minimal,,其他,legacy
+"Minimum 8 characters, including at least one number or special character.",,其他,frappe-zh_TW
+Models,,其他,legacy
+Modified By,,其他,frappe-zh
+Module is required for a standard Print Format Snippet,,其他,frappe-zh_TW
+Module is required for a standard Print Template,,其他,frappe-zh_TW
+"Module {0} has no folder in an app, so a standard sidebar cannot be written to it.",,其他,frappe-zh_TW
+Module {0} is now shipped by {1}; this site's module of that name is now {2}.,,其他,frappe-zh_TW
+More actions,,其他,frappe-zh_TW
+Mount On,,其他,frappe-zh_TW
+Move to...,,其他,frappe-zh_TW
+Move {0},,其他,frappe-zh_TW
+Moving {0},,其他,frappe-zh_TW
+Multiple actions (create button + docs link),,其他,frappe-zh_TW
+Mute sounds,,其他,frappe-zh_TW
+Muted,,其他,frappe-zh_TW
+My Settings,,其他,legacy
+Naming Rules,,其他,frappe-zh_TW
+Narrow down the list.,,其他,frappe-zh_TW
+New login to the Administrator account,,其他,frappe-zh_TW
+New Parent,,其他,frappe-zh_TW
+New Print Format,,其他,frappe-zh_TW
+New Template,,其他,frappe-zh_TW
+New Workflow,,其他,frappe-zh_TW
+Next page,,其他,frappe-zh_TW
+Next: {0},,其他,frappe-zh_TW
+No access,,其他,frappe-zh_TW
+No active user found with email address {0},,其他,frappe-zh_TW
+No addresses added yet,,其他,frappe-zh_TW
+No attachments,,其他,frappe-zh_TW
+No barcode value — set one in the panel,,其他,frappe-zh_TW
+No charts or cards yet,,其他,frappe-zh_TW
+No columns configured,,其他,frappe-zh_TW
+No contact details,,其他,frappe-zh_TW
+No contacts added yet,,其他,frappe-zh_TW
+No dashboard named {0},,其他,frappe-zh_TW
+No delay,,其他,frappe-zh_TW
+No document available to preview,,其他,frappe-zh_TW
+No document to preview,,其他,frappe-zh_TW
+No documents added.,,其他,frappe-zh_TW
+No documents found.,,其他,frappe-zh_TW
+No email account associated with the User. Please add an account under User > Settings > User Emails.,,其他,frappe-zh_TW
+No Email Templates found,,其他,frappe-zh_TW
+No HTML content yet.,,其他,frappe-zh_TW
+No image — set one in the panel,,其他,frappe-zh_TW
+No letter head,,其他,frappe-zh_TW
+No matching records,,其他,frappe-zh_TW
+No matching records.,,其他,frappe-zh_TW
+No module,,其他,frappe-zh_TW
+No New Notifications,,其他,frappe-zh_TW
+No notifications configured,,其他,frappe-zh_TW
+No of Rows,,其他,frappe-zh_TW
+No options,,其他,frappe-zh_TW
+No pages found.,,其他,frappe-zh_TW
+No Print Formats found,,其他,frappe-zh_TW
+No read notifications,,其他,frappe-zh_TW
+No records found.,,其他,frappe-zh_TW
+No related settings,,其他,frappe-zh_TW
+No reports found.,,其他,frappe-zh_TW
+No results,,其他,frappe-zh_TW
+No Role Profiles include this role.,,其他,frappe-zh_TW
+No roles have access yet.,,其他,frappe-zh_TW
+No rules found.,,其他,frappe-zh_TW
+No session defaults configured.,,其他,frappe-zh_TW
+No settings from other areas are linked to {0}.,,其他,frappe-zh_TW
+No source table selected,,其他,frappe-zh_TW
+No users have this role.,,其他,frappe-zh_TW
+No valid tree nodes found in the import file.,,其他,frappe-zh_TW
+No value to encode,,其他,frappe-zh_TW
+No Workflows found,,其他,frappe-zh_TW
+No workspaces found.,,其他,frappe-zh_TW
+No workspaces in this module.,,其他,frappe-zh_TW
+No {0} created,,其他,frappe-zh_TW
+No {0} records yet,,其他,frappe-zh_TW
+No. of Rows,,其他,frappe-zh_TW
+Noop Source,,其他,frappe-zh_TW
+Not Assigned,,其他,erpnext-zh_TW
+Not Editable,,其他,frappe-zh_TW
+Not in any app,,其他,frappe-zh_TW
+Not Used,,其他,frappe-zh_TW
+Nothing has been added yet.,,其他,frappe-zh_TW
+Nothing here yet,,其他,frappe-zh_TW
+Nothing left to navigate to,,其他,frappe-zh_TW
+Notification categories,,其他,frappe-zh_TW
+Notification Type,,其他,frappe-zh_TW
+Notification Type Preference,,其他,frappe-zh_TW
+Notifications By Type,,其他,frappe-zh_TW
+number card,,其他,frappe-zh_TW
+Numbered list,,其他,frappe-zh_TW
+Object,,其他,frappe-zh_TW
+"One entry on the dock. `link_type` says what kind of thing it opens, and each kind answers the two questions a click asks -- which page comes up and which shell comes up beside it -- in its own way. A `Sidebar` row *is* the shell: it selects that sidebar and opens its landing route. A `Workspace` row opens a page and derives its shell from the module that owns it. A `URL` row leaves the desk and has no shell at all. Every row also carries its own `icon` and `title`, so the rail reads the way its author wrote it -- blank at an upper layer means inherit. What a row points at *is* its identity, and none of it is stored: re-labelling cannot detach a row from itself, and re-pointing is not an edit but a different row. The same rows at all three layers -- the app's own dock, the site's arrangement and one person's -- told apart by the parent `Dock`, never by the row.",,其他,frappe-zh_TW
+"One layer of one app's dock. Three of them share this table, told apart by `app`, `user` and `standard`: the app's own dock, which an app ships as an exported document and a developer authors; the site's arrangement of it, curated by a Workspace Manager and applying to everyone; and one person's own, applied last and winning. A dock belongs to an app, so arranging ERPNext's rail does not touch frappe's -- and a layer is addressed by app plus user rather than by user alone. Same shape at all three, because the rows are identical and the parent is what says whose they are; see `Custom Sidebar`, which layers a sidebar the same way in a table of its own.",,其他,frappe-zh_TW
+"One ordered list holding both references to base items (`added` unset -- non-empty fields override, empty fields mean no opinion) and items this layer added (`added` set -- full items, rendered as they stand). Row order is the arrangement; base items not named here keep their base order and follow the ones that are, which is how a newly installed app's items still reach someone who has already reordered.",,其他,frappe-zh_TW
+Only files up to {0} MB are supported for preview.,,其他,frappe-zh_TW
+Only if Creator,,其他,legacy
+"Only meaningful on a `Custom Sidebar` row referring to a base item that has no link -- a Section Break or a spacer -- which is the one kind of row with nothing else to name it by. A base row stores none: an unlinked one is identified by a hash of its type and label, and a linked one by its own link columns, which is what lets a rename repair the base row and the customization naming it together.",,其他,frappe-zh_TW
+"Only meaningful on a `Custom Sidebar`, where a row is either a reference to a base item or an item the site or the user added.",,其他,frappe-zh_TW
+Only own,,其他,frappe-zh_TW
+Only pending invitations can be resent,,其他,frappe-zh_TW
+Only standard (app-shipped) workspaces can be customized.,,其他,frappe-zh_TW
+Only to you,,其他,frappe-zh_TW
+Only users with one of these roles can send SMS. Leave empty to allow only System Manager.,,其他,frappe-zh_TW
+Opacity,,其他,frappe-zh_TW
+Open file,,其他,frappe-zh_TW
+Open file in new tab,,其他,frappe-zh_TW
+Open Role Permissions Manager,,其他,frappe-zh_TW
+Open {0} Workspace,,其他,frappe-zh_TW
+Opening settings...,,其他,frappe-zh_TW
+Optional,,其他,legacy
+Optional heading,,其他,frappe-zh_TW
+Or copy and paste:,,其他,frappe-zh_TW
+Override Sidebar Position,,其他,frappe-zh_TW
+"Override whether the standard workspace is shown. ""Inherit"" keeps the app-shipped value.",,其他,frappe-zh_TW
+Overrides the dock label for this module.,,其他,frappe-zh_TW
+"Owned by an app: exported to its module's folder -- or to the app's own folder when it has no module -- and re-imported by migrate. Set via the Mark as Standard action, not by hand -- a standard sidebar with no exported file is an orphan and gets deleted on the next migrate. Everything else belongs to this site, however it got here.",,其他,frappe-zh_TW
+"Owned by the app: exported to `<app>/dock/<app>/<app>.json` and re-imported by migrate. This is the app layer, and the layer the other two are laid over. Ordinarily set via the Export to App action rather than by hand, which is why it is writable only in developer mode -- a standard dock with no exported file is an orphan and gets deleted on the next migrate.",,其他,frappe-zh_TW
+Padding,,其他,frappe-zh_TW
+Page break must follow a section,,其他,frappe-zh_TW
+Page size: {0},,其他,frappe-zh_TW
+Page to show on the website,,其他,legacy
+Page {0},,其他,legacy
+Pages this role can access.,,其他,frappe-zh_TW
+Paragraph,,其他,frappe-zh_TW
+Parent {0} not found in file,,其他,frappe-zh_TW
+Password changed,,其他,frappe-zh_TW
+"Path to the template file inside the app, e.g. templates/print_formats/my_template.html",,其他,frappe-zh_TW
+Permission added.,,其他,frappe-zh_TW
+Permission removed.,,其他,frappe-zh_TW
+Permission row not found after add. Please refresh.,,其他,frappe-zh_TW
+Permission row not found after conversion. Please refresh.,,其他,frappe-zh_TW
+Permission updated.,,其他,frappe-zh_TW
+Permissions reset,,其他,frappe-zh_TW
+Pick a record in the toolbar above to preview it.,,其他,frappe-zh_TW
+Pick a source table,,其他,frappe-zh_TW
+Pick a {0} to preview...,,其他,frappe-zh_TW
+Pick another title,,其他,frappe-zh_TW
+Placement,,其他,frappe-zh_TW
+Placement and empty state,,其他,frappe-zh_TW
+Plain,,其他,frappe-zh_TW
+"Plain text (strings render as text, never HTML)",,其他,frappe-zh_TW
+Please set at least one filter: User or DocType,,其他,frappe-zh_TW
+"Please {0}, click on the three dots (⋯) and select Manage to configure it.",,其他,frappe-zh_TW
+Pre-filled with all document fields. Customize from there.,,其他,frappe-zh_TW
+Prefix and suffix (rich content per option),,其他,frappe-zh_TW
+"Prefix, suffix and icon-only crumbs",,其他,frappe-zh_TW
+Preview not available for this file type.,,其他,frappe-zh_TW
+Preview: {0},,其他,frappe-zh_TW
+Previous page,,其他,frappe-zh_TW
+Print Format Snippet,,其他,frappe-zh_TW
+Print Formats,,其他,frappe-zh_TW
+Print Settings updated,,其他,frappe-zh_TW
+Product engineer. Writes the release notes nobody reads.,,其他,frappe-zh_TW
+Profiles,,其他,frappe-zh_TW
+Promise that fails,,其他,frappe-zh_TW
+Promise that succeeds,,其他,frappe-zh_TW
+Published version,,其他,frappe-zh_TW
+"Put <b>{0}</b> back to the sidebar its app ships? This removes the site's arrangement and every person's own, so nobody keeps a customization of this module.",,其他,frappe-zh_TW
+Put this sidebar back to the site's arrangement? Everything you have arranged here is dropped.,,其他,frappe-zh_TW
+"Put this sidebar back to what the apps ship? Everything the site has arranged here is dropped, for everyone.",,其他,frappe-zh_TW
+Queries,,其他,frappe-zh_TW
+Quick List,,其他,legacy
+quick list,,其他,frappe-zh_TW
+Radius,,其他,frappe-zh_TW
+Raw HTML or Jinja template,,其他,frappe-zh_TW
+Raw Typst markup,,其他,frappe-zh_TW
+Receive a copy of every email you send in your inbox.,,其他,frappe-zh_TW
+Receive an email for notifications of these types. Remove a type to stop its emails (in-app notifications are unaffected).,,其他,frappe-zh_TW
+Recent,,其他,frappe-zh_TW
+Recipient & Status,,其他,frappe-zh_TW
+Records you add will appear here.,,其他,frappe-zh_TW
+Refresh to see changes,,其他,frappe-zh_TW
+Related Reports,,其他,frappe-zh_TW
+Reload Tree,,其他,frappe-zh_TW
+Remove filter,,其他,frappe-zh_TW
+Remove formatting,,其他,frappe-zh_TW
+Remove Permission,,其他,frappe-zh_TW
+Remove selected,,其他,frappe-zh_TW
+Remove this role's access to {0}?,,其他,frappe-zh_TW
+Remove this role's permission on {0}?,,其他,frappe-zh_TW
+Remove {0} from this role?,,其他,frappe-zh_TW
+Removed from global search,,其他,frappe-zh_TW
+Removed Roles,,其他,frappe-zh_TW
+removed {0} row(s) from {1},,其他,frappe-zh_TW
+Report Settings,,其他,legacy
+Reporting & Sharing,,其他,frappe-zh_TW
+Reports this role can access.,,其他,frappe-zh_TW
+"Reset <b>{0}</b> to the standard, app-shipped version? This removes all site customizations.",,其他,frappe-zh_TW
+Reset for everyone,,其他,frappe-zh_TW
+Reset password,,其他,frappe-zh_TW
+Reset to Standard,,其他,frappe-zh_TW
+Reset {0} permissions to their default? This removes all customizations.,,其他,frappe-zh_TW
+Resizing preview...,,其他,frappe-zh_TW
+Resource Type,,其他,frappe-zh_TW
+Restore this version as your draft,,其他,frappe-zh_TW
+Results,,其他,frappe-zh_TW
+Reuse email templates when emailing {0}.,,其他,frappe-zh_TW
+Right-click here,,其他,frappe-zh_TW
+Right-click this task card,,其他,frappe-zh_TW
+Role Managed by Role Profile,,其他,frappe-zh_TW
+Role Profiles that include this role.,,其他,frappe-zh_TW
+Roles granted access on top of the app-shipped roles.,,其他,frappe-zh_TW
+Root records can't be deleted,,其他,frappe-zh_TW
+Root records can't be renamed,,其他,frappe-zh_TW
+Route Signature,,其他,frappe-zh_TW
+"Row #{0}: a dock entry opens a Sidebar, a Workspace or a web address, not a {1}.",,其他,frappe-zh_TW
+Row #{0}: an entry on this dock needs an icon and a title of its own.,,其他,frappe-zh_TW
+Row #{0}: Rate must be same as {1}: {2},,其他,erpnext-zh
+Row Data,,其他,frappe-zh_TW
+Row Numbers,,其他,frappe-zh_TW
+rows {0},,其他,frappe-zh_TW
+Same id updates in place,,其他,frappe-zh_TW
+Save & Apply,,其他,frappe-zh_TW
+Save & Apply Print Format,,其他,frappe-zh_TW
+Save as snippet,,其他,frappe-zh_TW
+Save failed,,其他,frappe-zh_TW
+Save Field as Snippet,,其他,frappe-zh_TW
+Save Layout,,其他,frappe-zh_TW
+Save Section as Snippet,,其他,frappe-zh_TW
+Save the document to attach files.,,其他,frappe-zh_TW
+Save the role first to view this information.,,其他,frappe-zh_TW
+Saved Reports,,其他,frappe-zh_TW
+Saved Snippets,,其他,frappe-zh_TW
+Saving…,,其他,frappe-zh_TW
+Schedule Send,,其他,legacy
+Scheduled Jobs,,其他,frappe-zh_TW
+Search by label or field name,,其他,frappe-zh_TW
+Search users,,其他,frappe-zh_TW
+Search users...,,其他,frappe-zh
+Secondary,,其他,frappe-zh_TW
+Section saved as snippet,,其他,frappe-zh_TW
+Sections hold the columns and fields of your document.,,其他,frappe-zh_TW
+See warning icons on nodes below or check the Warnings section.,,其他,frappe-zh_TW
+Select at least one field,,其他,frappe-zh_TW
+Select date,,其他,frappe-zh
+Select date range,,其他,frappe-zh_TW
+Select Options,,其他,frappe-zh_TW
+Select table…,,其他,frappe-zh_TW
+Selected Model,,其他,frappe-zh_TW
+"Selected row, descriptions and links",,其他,frappe-zh_TW
+Selection,,其他,frappe-zh_TW
+Send automatic notifications for events on any {0}.,,其他,frappe-zh_TW
+Send email,,其他,frappe-zh
+Send me a copy of outgoing emails,,其他,frappe-zh_TW
+Send notifications for email threads,,其他,frappe-zh_TW
+Send raw ESC/POS commands to a label or thermal printer.,,其他,frappe-zh_TW
+Series added,,其他,frappe-zh_TW
+Series already exists,,其他,frappe-zh_TW
+Series removed,,其他,frappe-zh_TW
+Series updated,,其他,frappe-zh_TW
+Set as Primary,,其他,frappe-zh_TW
+Set default values for the current session. Values set here will be autofilled in forms and reports.,,其他,frappe-zh_TW
+set {0} to,,其他,frappe-zh_TW
+set {0} to {1} in row #{2},,其他,frappe-zh_TW
+Setting Field,,其他,frappe-zh_TW
+Settings DocType,,其他,frappe-zh_TW
+Settings from across the system that apply to {0}.,,其他,frappe-zh_TW
+"Settings from Single doctypes applied to a doctype, with one standard and one custom record shown in DocType Settings → General.",,其他,frappe-zh_TW
+Setup a multi-step workflow for {0}.,,其他,frappe-zh_TW
+Setup is already in progress. Please try again in a moment.,,其他,frappe-zh_TW
+Shapes,,其他,frappe-zh_TW
+Shared with everyone,,其他,legacy
+"Ship as files in an app, tracked in git.",,其他,frappe-zh_TW
+"Ship as files in an app, tracked in git. Developer mode only; duplicate to edit.",,其他,frappe-zh_TW
+Shortcut,,其他,legacy
+"Show a colon after field labels (e.g. ""Name:""), matching the older print style.",,其他,frappe-zh_TW
+"Show a summary dashboard with charts and statistics, where available, at the top of forms.",,其他,frappe-zh_TW
+Show all (including disabled),,其他,frappe-zh_TW
+Show Colon After Field Labels,,其他,frappe-zh_TW
+Show column when,,其他,frappe-zh_TW
+Show custom icon,,其他,frappe-zh_TW
+Show desktop and in-app notifications for activity on your account.,,其他,frappe-zh_TW
+Show less,,其他,frappe-zh
+Show navigation buttons to view the previous and next record in the form toolbar.,,其他,frappe-zh_TW
+Show row when,,其他,frappe-zh_TW
+"Show the activity timeline with comments, emails, and version history.",,其他,frappe-zh_TW
+Show title,,其他,frappe-zh_TW
+Show with description,,其他,frappe-zh_TW
+Show with Undo,,其他,frappe-zh_TW
+Showing all {0} rows,,其他,frappe-zh_TW
+Showing {0} of {1},,其他,frappe-zh_TW
+Showing {0} of {1} columns.,,其他,frappe-zh_TW
+Showing {0} of {1} rows and {2} of {3} columns.,,其他,frappe-zh_TW
+Showing {0} of {1} rows.,,其他,frappe-zh_TW
+"Sidebar intent for a module, at either of the two layers a site has. `user` is what tells them apart: blank is the site layer, curated by a Workspace Manager and applying to everyone; a user's name is that person's own arrangement, which is applied on top and wins. The `Custom *` prefix elsewhere in this repo means site-owned override of app-shipped content, and this doctype knowingly overloads it: with the layers structurally identical there is nothing to gain from a second doctype, and `user` makes the layer unambiguous at a glance. Do not ""fix"" this by splitting it.",,其他,frappe-zh_TW
+Sidebar is no longer shipped with {0},,其他,frappe-zh_TW
+Sidebar Item,,其他,frappe-zh_TW
+Sidebar Menu,,其他,frappe-zh_TW
+Sidebar Moved,,其他,frappe-zh_TW
+Sidebar Position,,其他,frappe-zh_TW
+Sidebar reset for everyone,,其他,frappe-zh_TW
+Sidebar reset to the site's,,其他,frappe-zh_TW
+Sidebar saved to its app,,其他,frappe-zh_TW
+Sidebar updated,,其他,frappe-zh_TW
+Sidebar updated for everyone,,其他,frappe-zh_TW
+Sides,,其他,frappe-zh_TW
+Sign in,,其他,legacy
+Sizes,,其他,frappe-zh_TW
+"Sizes, with icons (sm is the default)",,其他,frappe-zh_TW
+Skip Row,,其他,frappe-zh_TW
+Skipped Rows,,其他,frappe-zh_TW
+Slow,,其他,frappe-zh_TW
+Snippet name,,其他,frappe-zh_TW
+Snippet Type,,其他,frappe-zh_TW
+Some settings tabs may not load. Please refresh the page.,,其他,frappe-zh_TW
+Sort by,,其他,frappe-zh_TW
+Space Between,,其他,frappe-zh_TW
+Space Evenly,,其他,frappe-zh_TW
+Spacing,,其他,frappe-zh_TW
+Split across pages,,其他,frappe-zh_TW
+Sr. No,,其他,legacy
+Stage,,其他,frappe-zh
+Standard DocType Settings Map can only be changed in Developer Mode.,,其他,frappe-zh_TW
+Standard maps are shipped with an app and can only be changed in Developer Mode. Leave unchecked for user-created (custom) maps.,,其他,frappe-zh_TW
+Standard workspaces can't be edited directly. Your changes are saved as a customization.,,其他,frappe-zh_TW
+Standard workspaces cannot be deleted. Reset to standard instead.,,其他,frappe-zh_TW
+Start blank,,其他,frappe-zh_TW
+Start Closed,,其他,frappe-zh_TW
+Start from default,,其他,frappe-zh_TW
+Start with,,其他,frappe-zh_TW
+Starting from the default layout instead.,,其他,frappe-zh_TW
+Static value,,其他,frappe-zh_TW
+status,,其他,frappe-zh
+Step {0} of {1},,其他,frappe-zh_TW
+"Stop shipping this sidebar with {0}? Its document and its exported file are both removed, and the module goes back to the sidebar generated from its contents.",,其他,frappe-zh_TW
+"Stop shipping {0} with its app? Its exported file and this document are removed, and {1} goes back to the sidebar computed from its contents.",,其他,frappe-zh_TW
+Strength:,,其他,frappe-zh_TW
+Strikethrough,,其他,frappe-zh_TW
+String,,其他,frappe-zh_TW
+Striped,,其他,frappe-zh_TW
+Styled,,其他,frappe-zh_TW
+Submenus,,其他,frappe-zh_TW
+Submission,,其他,frappe-zh
+Subscript,,其他,frappe-zh_TW
+Successfully inserted {0},,其他,frappe-zh_TW
+Successfully inserted {0} and updated {1} out of {2} records.,,其他,frappe-zh_TW
+Superscript,,其他,frappe-zh_TW
+"Switch between light, dark, or system theme",,其他,erpnext-zh_TW
+Switched back to Chromium: {0},,其他,frappe-zh_TW
+Switched to {0},,其他,frappe-zh_TW
+Table title,,其他,frappe-zh_TW
+Target Document Type,,其他,legacy
+Task list,,其他,frappe-zh_TW
+Task Name,,其他,frappe-zh
+Task Progress,,其他,frappe-zh
+Text color,,其他,frappe-zh_TW
+Text direction,,其他,frappe-zh_TW
+Text style,,其他,frappe-zh_TW
+The Administrator account may be compromised. Change the Administrator password immediately.,,其他,frappe-zh_TW
+the app,,其他,frappe-zh_TW
+"The app this one mounts on, for a companion app -- one with no rail of its own, whose entries live on a host's. Blank on every ordinary dock. An **app name** rather than a Link to a `Dock`: every consumer wants a string, and a pin aimed at a record would be a pin aimed at one of that app's three layers, which means nothing. App-layer only: `depends_on` hides it elsewhere and `validate` blanks it, because hiding a field does not stop an API write.",,其他,frappe-zh_TW
+"The app this sidebar is placed in. Derived from the module when there is one -- a module sits in exactly one app. Author-set when there is not: an app-rooted sidebar has no module to derive it from, and this is then the only thing that says which app ships the file.",,其他,frappe-zh_TW
+The app whose dock lists this module. A custom module may leave it empty and stand on its own.,,其他,frappe-zh_TW
+"The app whose dock this layer arranges. Required: a dock belongs to an app, and a layer that named none would be one arrangement spanning every rail. An `Autocomplete` over installed apps rather than a Link, because there is no `App` doctype -- the house spelling, shared with `Sidebar.app` and `Desktop Icon.app`.",,其他,frappe-zh_TW
+The DocType these settings apply to.,,其他,frappe-zh_TW
+The link expires in 1 minute.,,其他,frappe-zh_TW
+The link expires in {0} minutes.,,其他,frappe-zh_TW
+The linked documents will be cancelled in the background along with {0}. You will be notified when it completes.,,其他,frappe-zh_TW
+The linked documents will be deleted in the background along with {0}. You will be notified when it completes.,,其他,frappe-zh_TW
+"The module this sidebar belongs to. Neither required nor unique: one module may own several sidebars, and which of them answers for the module itself is decided by the name -- the one called after the module -- rather than by a column here. May also be blank, which means the sidebar belongs to its app rather than to any one of the app's modules; such a sidebar is exported to the app's own folder and says which app in `app`.",,其他,frappe-zh_TW
+The module this workspace belongs to. Decides which module's dock entry and sidebar it appears under.,,其他,frappe-zh_TW
+The next generated name continues after this number.,,其他,frappe-zh_TW
+"The ordered entries this layer has an opinion about. Row order is the arrangement; an entry this layer never names keeps its incoming order and follows the ones it does, which is how a newly installed app's modules still reach someone who has already arranged their dock.",,其他,frappe-zh_TW
+"The person whose own arrangement this is. Blank means the app's own dock or the site's arrangement of it, told apart by `standard`.",,其他,frappe-zh_TW
+"The record this entry opens, in the doctype `link_type` names. A `Sidebar` target need not exist as a document: most modules have a computed base and no `Sidebar` row at all, so a row of that kind names a shell rather than referencing one, which is why link validation on a `Dock` is a deliberate no-op.",,其他,frappe-zh_TW
+the sidebar generated from this module's contents,,其他,frappe-zh_TW
+the site's,,其他,frappe-zh_TW
+"The site's editor.js block layout for this workspace, shown verbatim. Once set, the app's later changes to this workspace's layout stop reaching the site; roles, icon and visibility keep updating. Managed by the workspace editor.",,其他,frappe-zh_TW
+The title of a standard workspace is managed by the app.,,其他,frappe-zh_TW
+The Typst block could not render its template: {0},,其他,frappe-zh_TW
+The Typst block in {0} does not compile: {1},,其他,frappe-zh_TW
+The Typst block in {0} has a template error: {1},,其他,frappe-zh_TW
+The Typst renderer cannot embed this image: {0},,其他,frappe-zh_TW
+The workspace list may not load. Please refresh the page.,,其他,frappe-zh_TW
+Theme and layout preferences.,,其他,frappe-zh_TW
+Themes,,其他,frappe-zh_TW
+There is already a section called {0}.,,其他,frappe-zh_TW
+There is nothing else you need to do.,,其他,frappe-zh_TW
+There is nothing to export for {0}. Put some entries on its dock first.,,其他,frappe-zh_TW
+These fields no longer exist in the DocType and were removed from the layout: {0},,其他,frappe-zh_TW
+This app has nothing to arrange,,其他,frappe-zh_TW
+This can't be saved with a Typst block: {0},,其他,frappe-zh_TW
+This chart has not been built,,其他,frappe-zh_TW
+This DocType is deprecated and may be removed in a future release,,其他,frappe-zh_TW
+This doctype isn't named by a series.,,其他,frappe-zh_TW
+This document is a draft and cannot be printed.,,其他,frappe-zh_TW
+This document is cancelled and cannot be printed.,,其他,frappe-zh_TW
+"This drops the dock arrangement of every person on this site for {0}, and the site's own, back to what the app ships. It cannot be undone.",,其他,frappe-zh_TW
+This feature is deprecated and may be removed in a future release,,其他,frappe-zh_TW
+This format can no longer render through Typst: {0},,其他,frappe-zh_TW
+This format cannot use the Typst renderer: {0},,其他,frappe-zh_TW
+"This format uses a Typst block, so its PDF Renderer must be Typst.",,其他,frappe-zh_TW
+"This format uses a Typst block, which only the Typst renderer can print. Set the PDF Renderer to Typst or remove the block.",,其他,frappe-zh_TW
+This invitation expires in 1 day.,,其他,frappe-zh_TW
+This invitation expires in {0} days.,,其他,frappe-zh_TW
+This invitation has expired,,其他,frappe-zh_TW
+This is an archive of the previous navigation. Customize the module's sidebar instead.,,其他,frappe-zh_TW
+This label is already used by another {0} in this workspace.,,其他,frappe-zh_TW
+This module has nothing to arrange,,其他,frappe-zh_TW
+"This module is the linked entity's default home — where it opens when nothing else decides — even when another app defines it. A sidebar that already lists the entity still holds you, so this settles cold entry rather than overriding where you are. Flag what you mean to own: a claim is declarative, so set it on the entities your app is about rather than only where you expect the default to disagree with you. Only an app-shipped sidebar may claim.",,其他,frappe-zh_TW
+This page has not been built,,其他,frappe-zh_TW
+This role does not have access to any pages.,,其他,frappe-zh_TW
+This role does not have access to any reports.,,其他,frappe-zh_TW
+This role does not have access to any workspaces.,,其他,frappe-zh_TW
+"This row *is* the entry, rather than an opinion about one a lower layer holds. Stored rather than inferred from the row carrying a body: under partial opinions a reference may carry an icon and no title, so body-presence stops telling the two apart -- and a reference to a row the app has since deleted would resurrect as a label-less button.",,其他,frappe-zh_TW
+This row has fewer cells than the header — check for missing commas or columns,,其他,frappe-zh_TW
+This row has more cells than the header — check for extra commas or columns,,其他,frappe-zh_TW
+"This sidebar is customized on this site, and that arrangement is applied on top of what you save here.",,其他,frappe-zh_TW
+This site is in read-only mode - it is undergoing maintenance or being updated.,,其他,frappe-zh_TW
+This site needs a migration,,其他,frappe-zh_TW
+This site's setup must run through the built-in wizard.,,其他,frappe-zh_TW
+This Web Form Request has already been used,,其他,frappe-zh_TW
+This Web Form Request has expired,,其他,frappe-zh_TW
+This workspace is hidden from other users. You can see it because you're a Workspace Manager.,,其他,frappe-zh_TW
+"This workspace isn't in any app's sidebar, so it can only be found through search. Ask a Workspace Manager to add it to an app.",,其他,frappe-zh_TW
+"This workspace isn't in any module's sidebar yet, so there's no way to navigate to it. Pick the module it belongs to.",,其他,frappe-zh_TW
+Timing (quick preview: shorter delays),,其他,frappe-zh_TW
+To a group of users,,其他,frappe-zh_TW
+To everyone,,其他,frappe-zh_TW
+Toggle Flash,,其他,frappe-zh_TW
+Too many redirects while fetching {0},,其他,frappe-zh_TW
+Transform,,其他,frappe-zh_TW
+Transparent,,其他,frappe-zh_TW
+Tree Preview,,其他,frappe-zh_TW
+Tree preview of {0} nodes,,其他,frappe-zh_TW
+Try a different search.,,其他,frappe-zh_TW
+Type Name,,其他,frappe-zh_TW
+Type something...,,其他,frappe-zh_TW
+Types,,其他,frappe-zh_TW
+"Types (same options, four looks)",,其他,frappe-zh_TW
+Typst (fast),,其他,frappe-zh_TW
+Typst block requires the Typst renderer,,其他,frappe-zh_TW
+Typst block — content appears in the PDF,,其他,frappe-zh_TW
+Typst Markup,,其他,frappe-zh_TW
+Typst renderer unavailable,,其他,frappe-zh_TW
+Unable to load attachments.,,其他,frappe-zh_TW
+Underline,,其他,frappe-zh_TW
+Undo Skip,,其他,frappe-zh_TW
+Unlink {0},,其他,frappe-zh_TW
+Unlink {0} {1} from {2}?,,其他,frappe-zh_TW
+Unmark as Standard,,其他,frappe-zh_TW
+Unset as Primary,,其他,frappe-zh_TW
+Untitled section,,其他,frappe-zh_TW
+Upcoming events,,其他,frappe-zh_TW
+Updated {0},,其他,frappe-zh_TW
+updated {0},,其他,frappe-zh_TW
+Updating global search,,其他,frappe-zh_TW
+Upload an image or use a URL,,其他,frappe-zh_TW
+Upload Photo,,其他,frappe-zh_TW
+Uploaded,,其他,frappe-zh
+Upsert,,其他,frappe-zh_TW
+"Use ""{0}""",,其他,frappe-zh_TW
+Use template,,其他,frappe-zh_TW
+Use {0} for values from the document.,,其他,frappe-zh_TW
+Used for items valued at Standard Cost: the difference between the purchase price and the standard rate is booked here.,,其他,erpnext-zh
+user,,其他,frappe-zh
+User added.,,其他,frappe-zh_TW
+User created.,,其他,frappe-zh_TW
+User Workspaces,,其他,frappe-zh_TW
+Users who have this role.,,其他,frappe-zh_TW
+Users with any of these roles can see this workspace,,其他,frappe-zh_TW
+Value Based On field is required to create a dashboard chart,,其他,frappe-zh_TW
+Value Color,,其他,frappe-zh_TW
+Value from,,其他,frappe-zh_TW
+Value in File,,其他,frappe-zh_TW
+Value Mappings,,其他,frappe-zh_TW
+Value text,,其他,frappe-zh_TW
+Version History,,其他,frappe-zh_TW
+Version restored,,其他,frappe-zh_TW
+Version saved,,其他,frappe-zh_TW
+Vertical,,其他,frappe-zh_TW
+Vertical (in a flex row),,其他,frappe-zh_TW
+"Vertical (subtle, underline, and right-attached browser-tab)",,其他,frappe-zh_TW
+Vertical whitespace,,其他,frappe-zh_TW
+"Vertical, with icons",,其他,frappe-zh_TW
+Visible,,其他,frappe-zh_TW
+visible_types entries must be strings or {type: [fields]} maps,,其他,frappe-zh_TW
+visible_types fields for {0} must be a list,,其他,frappe-zh_TW
+visible_types is not valid JSON: {0},,其他,frappe-zh_TW
+visible_types must be a list,,其他,frappe-zh_TW
+Wait for it to finish. Deleting the lock file {} will not release the lock.,,其他,frappe-zh_TW
+We do not allow editing of this document.,,其他,frappe-zh_TW
+Web Form Request,,其他,frappe-zh_TW
+Web Form Request key is required,,其他,frappe-zh_TW
+Web Form Request link copied,,其他,frappe-zh_TW
+Web Form Values,,其他,frappe-zh_TW
+"What kind of thing this entry opens. Spelled the way `Sidebar Item` spells it, so `frappe.ui.sidebar_item.get_route(row)` takes the two page kinds unchanged. `Sidebar` is a value here because a module entry is an entry like any other: it opens the shell, which is the one destination that is not a page.",,其他,frappe-zh_TW
+what the apps ship,,其他,frappe-zh_TW
+"What the rail draws this entry with. Required when the row *adds* an entry, because nothing below it holds one; optional when it references an entry a lower layer already has, where blank means inherit and filled is an override.",,其他,frappe-zh_TW
+What the recipient receives by email when this notification fires. Mirrors Title/Description by default; set these to make the email differ from the in-app text.,,其他,frappe-zh_TW
+"What this sidebar is called, on screen and as its record name (`autoname: field:title`). Defaults to the module's name, and the default is stored -- so a module's own sidebar keeps the name it has always had, and a second sidebar under that module is told apart by being called something else. `unique` on top of that adds one thing the primary key does not: it refuses a second sidebar claiming the title of a row whose name has drifted away from it -- a legacy row, or one written straight to the table.",,其他,frappe-zh_TW
+"When active, this map is used for its doctype. An active custom map overrides the standard one.",,其他,frappe-zh_TW
+Where,,其他,frappe-zh
+Where a web address entry goes. A URL row has no shell and is gated by nothing.,,其他,frappe-zh_TW
+Which module's sidebar this workspace appears in,,其他,frappe-zh_TW
+Who can see this workspace,,其他,frappe-zh_TW
+widget,,其他,frappe-zh_TW
+Width (px),,其他,frappe-zh_TW
+Width in pixels,,其他,frappe-zh_TW
+With a create action,,其他,frappe-zh_TW
+With action,,其他,frappe-zh_TW
+With click handlers,,其他,frappe-zh_TW
+With description,,其他,frappe-zh_TW
+With icon,,其他,frappe-zh_TW
+With image,,其他,frappe-zh_TW
+With indicator,,其他,frappe-zh_TW
+Working...,,其他,frappe-zh_TW
+Workspace reset to standard,,其他,frappe-zh_TW
+Workspace updated,,其他,frappe-zh_TW
+Workspace {0} deleted,,其他,frappe-zh_TW
+Workspaces this role can access.,,其他,frappe-zh_TW
+Workspaces whose sidebars were merged to build this one. Read by the module-split tool.,,其他,frappe-zh_TW
+Write the format by hand in HTML and Jinja.,,其他,frappe-zh_TW
+Write Typst here. Use {0} for values from the document. Check the PDF preview to see the result.,,其他,frappe-zh_TW
+Write {0} into {1} so the app ships it?,,其他,frappe-zh_TW
+You are impersonating {0}.,,其他,frappe-zh_TW
+You are not allowed to assign layouts to other users,,其他,frappe-zh_TW
+You are not allowed to create or edit global layouts,,其他,frappe-zh_TW
+You are not allowed to delete global layouts,,其他,frappe-zh_TW
+You are not allowed to delete this layout,,其他,frappe-zh_TW
+You are not allowed to update global layouts,,其他,frappe-zh_TW
+You are not allowed to update this layout,,其他,frappe-zh_TW
+You are not permitted to access {0}.,,其他,frappe-zh_TW
+You are not permitted to change Print Settings,,其他,frappe-zh_TW
+You are not permitted to send SMS,,其他,frappe-zh_TW
+You can also drag column borders directly in the list view to resize,,其他,frappe-zh_TW
+You created this document,,其他,frappe-zh_TW
+You do not have access to this AI session,,其他,frappe-zh_TW
+You do not have permission to modify pages,,其他,frappe-zh_TW
+You don't have permission to view this.,,其他,frappe-zh_TW
+You have no new notifications,,其他,frappe-zh_TW
+You must login to use this form,,其他,frappe-zh_TW
+You need the Workspace Manager role to create a workspace others can see.,,其他,frappe-zh_TW
+You need the Workspace Manager role to delete this workspace.,,其他,frappe-zh_TW
+You need the Workspace Manager role to make a workspace public.,,其他,frappe-zh_TW
+You need the Workspace Manager role to manage this workspace.,,其他,frappe-zh_TW
+You need the Workspace Manager role to move this workspace.,,其他,frappe-zh_TW
+You need to be Workspace Manager to change the dock for everyone.,,其他,frappe-zh_TW
+You need to be Workspace Manager to change this for everyone.,,其他,frappe-zh_TW
+You need to be Workspace Manager to reset a workspace.,,其他,frappe-zh_TW
+You need to be Workspace Manager to reset the dock for everyone.,,其他,frappe-zh_TW
+You need to be Workspace Manager to reset this for everyone.,,其他,frappe-zh_TW
+You need to be Workspace Manager to see the dock's site layer.,,其他,frappe-zh_TW
+You need to be Workspace Manager to see the sidebar's site layer.,,其他,frappe-zh_TW
+You're invited to join {0},,其他,frappe-zh_TW
+Your invitation has been cancelled,,其他,frappe-zh_TW
+Your invitation to join {0} is no longer valid. Ask your team to send a new invitation if you'd still like to join.,,其他,frappe-zh_TW
+"Your invitation to join {0} was cancelled by the site administrator. If this was a mistake, reach out to your team to request a new invitation.",,其他,frappe-zh_TW
+Your Layouts,,其他,frappe-zh_TW
+Your session has expired due to inactivity. Please log in again to continue.,,其他,frappe-zh_TW
+Your verification code,,其他,frappe-zh_TW
+{0} belongs to its app and can only be edited in developer mode. Customize the sidebar instead to change it for this site.,,其他,frappe-zh_TW
+{0} cancelled,,其他,frappe-zh_TW
+{0} completed,,其他,frappe-zh_TW
+{0} contains invalid field(s): {1},,其他,frappe-zh_TW
+{0} created this document,,其他,frappe-zh_TW
+{0} documents become searchable for everyone in this site,,其他,frappe-zh_TW
+{0} does not exist,,其他,frappe-zh_TW
+{0} failed,,其他,frappe-zh_TW
+{0} has changed since you opened it. Refresh to get the latest version.,,其他,frappe-zh_TW
+{0} has children but Is Group is 0 — parent must be a group node,,其他,frappe-zh_TW
+{0} has invited you to join {1}.,,其他,frappe-zh_TW
+{0} has no field {1},,其他,frappe-zh_TW
+{0} is a built-in Notification Type and cannot be deleted. Disable it instead.,,其他,frappe-zh_TW
+{0} is already on the sidebar,,其他,frappe-zh_TW
+{0} is an archive of the previous navigation and can no longer be edited. Customize the module's sidebar instead.,,其他,frappe-zh_TW
+"{0} is another module's name, and a sidebar's title is what the desk calls it by.",,其他,frappe-zh_TW
+{0} is back to standard,,其他,frappe-zh_TW
+{0} is empty — click to add,,其他,frappe-zh_TW
+{0} is no longer a sidebar of {1}. Reopen the one you meant to arrange.,,其他,frappe-zh_TW
+{0} is no longer standard; its exported file has been removed.,,其他,frappe-zh_TW
+{0} is not a classic print format,,其他,frappe-zh_TW
+{0} is not a module you can assign a workspace to.,,其他,frappe-zh_TW
+{0} is not a module.,,其他,frappe-zh_TW
+{0} is not a valid condition: {1},,其他,frappe-zh_TW
+{0} is not an app on this site.,,其他,frappe-zh_TW
+{0} is now standard and exported to {1}.,,其他,frappe-zh_TW
+{0} is the default print format for {1}. Disabling it will remove it as the default. Do you want to continue?,,其他,frappe-zh_TW
+{0} items,,其他,frappe-zh_TW
+{0} more not shown,,其他,frappe-zh_TW
+{0} moved under {1},,其他,frappe-zh_TW
+{0} must be a hex color code like #1a5fb4,,其他,frappe-zh_TW
+"{0} never sends email, so it cannot be enabled for users.",,其他,frappe-zh_TW
+{0} now has no rail; its exported dock has been removed.,,其他,frappe-zh_TW
+{0} of 120 files,,其他,frappe-zh_TW
+{0} Permission for {1},,其他,frappe-zh_TW
+{0} saved section(s) already exist by name and were not imported,,其他,frappe-zh_TW
+{0} selected,,其他,frappe-zh_TW
+{0} ships no dock yet. Export one to the app first.,,其他,frappe-zh_TW
+{0} unlinked,,其他,frappe-zh_TW
+"{0} was hidden, and is back on the sidebar",,其他,frappe-zh_TW
+"{0} workspace(s) have no module, so nothing can navigate to them. Give each one a module below.",,其他,frappe-zh_TW
+"{0} workspace(s) in this module, which this site owns.",,其他,frappe-zh_TW
+"{0} workspace(s) in this module, which {1} ships.",,其他,frappe-zh_TW
+"{0} workspace(s) name the module {1}, which doesn't exist on this site — nothing can navigate to them. Give each one a module below.",,其他,frappe-zh_TW
+{0} {1} does not exist.,,其他,frappe-zh
+{0} {1} is linked with the following documents: {2},,其他,frappe-zh_TW
+{0} {1} is linked with too many documents to list. Delete all of them in the background along with {1}? You will be notified when it completes.,,其他,frappe-zh_TW
+{0} {1} is linked with too many submitted documents to list. Cancel all of them in the background along with {1}? You will be notified when it completes.,,其他,frappe-zh_TW
+{0}% complete,,其他,erpnext-zh_TW
+{0}'s dock belongs to its app and can only be authored in developer mode. Arrange the dock instead to change it for this site.,,其他,frappe-zh_TW
+{0}'s dock is now standard and exported to the app.,,其他,frappe-zh_TW
+{0}'s roles come from the Role Profile {1}. Edit that to change this.,,其他,frappe-zh_TW
+{0}.js will no longer run. A Frappe UI page is drawn by its island.,,其他,frappe-zh_TW
+{0}: Link field cannot reference DocType {1} without Guest read permission,,其他,frappe-zh_TW
+Maintain Stock,Item,生产与库存,测试站表单校译
+Is Fixed Asset,Item,生产与库存,测试站表单校译
+Disabled,Item,生产与库存,测试站表单校译
+Default Unit of Measure,Item,生产与库存,测试站表单校译
+Over Delivery/Receipt Allowance (%),Item,生产与库存,测试站表单校译
+Over Billing Allowance (%),Item,生产与库存,测试站表单校译
+Job Cards,Work Order,生产与库存,测试站表单校译
+Stock Entries,Work Order,生产与库存,测试站表单校译
+Material Requests,Work Order,生产与库存,测试站表单校译
+Item To Manufacture,Work Order,生产与库存,测试站表单校译
+Qty To Manufacture,Work Order,生产与库存,测试站表单校译
+Work-in-Progress Warehouse,Work Order,生产与库存,测试站表单校译
+Target Warehouse,Work Order,生产与库存,测试站表单校译
+Qty to Manufacture,Job Card,生产与库存,测试站表单校译
+Stock UOM,Job Card,生产与库存,测试站表单校译
+WIP Warehouse,Job Card,生产与库存,测试站表单校译
+Source Warehouse,Job Card,生产与库存,测试站表单校译
+Stock Entry Type,Stock Entry,生产与库存,测试站表单校译
+Items,Stock Entry,生产与库存,测试站表单校译
+Total Outgoing Value (Consumption),Stock Entry,生产与库存,测试站表单校译
+Total Incoming Value (Receipt),Stock Entry,生产与库存,测试站表单校译
+Total Value Difference (Incoming - Outgoing),Stock Entry,生产与库存,测试站表单校译
+BOM Configuration,BOM,生产与库存,测试站表单校译
+Exploded Items,BOM,生产与库存,测试站表单校译
+With Operations,BOM,生产与库存,测试站表单校译

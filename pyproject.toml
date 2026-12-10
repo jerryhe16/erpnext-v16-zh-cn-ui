@@ -1,0 +1,11 @@
+[build-system]
+requires = ["flit_core>=3.9,<4"]
+build-backend = "flit_core.buildapi"
+
+[project]
+name = "erpnext_zh_hans"
+authors = [{name = "JieWu Intelligence"}]
+description = "Simplified Chinese terminology and missing interface strings for Frappe and ERPNext v16"
+requires-python = ">=3.11"
+dynamic = ["version"]
+license = {file = "LICENSE-app"}

@@ -1,0 +1,61 @@
+Item	物料
+Item Code	物料编码
+Item Group	物料组
+Item Variant	物料变体
+Item Template	物料模板
+Warehouse	仓库
+Stock	库存
+Stock Entry	库存分录
+Stock Ledger	库存台账
+Stock Ledger Entry	库存台账分录
+Stock Reconciliation	库存对账
+Stock Balance	库存余额
+Stock Value	库存价值
+Balance Qty	结存数量
+Valuation Rate	估值单价
+Valuation Method	计价方法
+Standard Cost	标准成本
+Serial Number	序列号
+Batch Number	批号
+Serial and Batch Bundle	序列号和批次组合
+Batch	批次
+Quantity	数量
+UOM	计量单位
+Bill of Materials	物料清单
+BOM	BOM
+Manufacturing	生产制造
+Work Order	工单
+Job Card	工序卡
+Workstation	工作站
+Production Plan	生产计划
+Routing	工艺路线
+Operation	工序
+Raw Material	原材料
+Finished Good	成品
+Sub Assembly	子装配件
+Material Request	物料需求单
+Purchase Order	采购订单
+Purchase Receipt	采购收货单
+Purchase Invoice	采购发票
+Sales Order	销售订单
+Sales Invoice	销售发票
+Delivery Note	发货单
+Supplier	供应商
+Customer	客户
+Cost Center	成本中心
+General Ledger	总账
+Payment Entry	付款分录
+Agent	智能体
+Sub-agent	子智能体
+Tool	工具
+Skill	技能
+Knowledge Base	知识库
+Session	会话
+Provider	服务提供商
+Embedding	嵌入向量
+Approval Mode	审批模式
+Flow	Flow
+DocType	单据类型
+Workflow	工作流
+Workspace	工作区
+Document	单据
