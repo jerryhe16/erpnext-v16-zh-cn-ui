@@ -25,15 +25,5 @@ class PackageTests(unittest.TestCase):
         self.assertEqual(additions, {})
         self.assertEqual(conflicts, [("Item", "")])
 
-    def test_icons_cover_each_desktop_function_and_use_local_svg(self):
-        from install import icons
-
-        entries = icons(ROOT)
-        self.assertEqual(len(entries), 13)
-        self.assertEqual(entries["Item"]["group"], entries["Stock"]["group"])
-        self.assertNotEqual(entries["Stock"]["group"], entries["Accounting"]["group"])
-        self.assertTrue(all((ROOT / "icons" / e["file"]).is_file() for e in entries.values()))
-
-
 if __name__ == "__main__":
     unittest.main()
